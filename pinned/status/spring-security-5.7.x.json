@@ -1,10 +1,10 @@
 {
   "line": "spring-security-5.7.x",
   "book_version": "v2026.11.30.33",
-  "as_of": "2026-11-30T16:03:45Z",
+  "as_of": "2026-12-04T10:05:35Z",
   "status": "not fixed",
   "chain": "",
-  "in_scope": 73,
+  "in_scope": 74,
   "fixed": [],
   "in_progress": [],
   "open": [
@@ -271,6 +271,10 @@
     {
       "cve": "CVE-2026-5588",
       "library": "org.bouncycastle:bcpkix-jdk15on"
+    },
+    {
+      "cve": "CVE-2026-59281",
+      "library": "org.springframework:spring-web"
     },
     {
       "cve": "CVE-2026-59889",
