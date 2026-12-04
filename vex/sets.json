@@ -1,7 +1,27 @@
 {
-  "generated_at": "2026-11-27T12:16:18Z",
+  "generated_at": "2026-12-04T13:46:19Z",
   "feed_version": 37,
   "sets": [
+    {
+      "set": "dev-finos-osera-forks/@",
+      "members": 2,
+      "coordinates": [
+        "org.springframework:spring-expression@5.3.39.1-osera-00007",
+        "org.springframework:spring-instrument@5.3.39.1-osera-00007"
+      ],
+      "state": "held",
+      "held_since": "2026-12-04T13:46:19Z",
+      "reasons": [
+        {
+          "member": "org.springframework:spring-expression@5.3.39.1-osera-00007",
+          "why": "evidence chain not complete: files: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); evidence: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); signatures: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); document: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); producer: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); verdict: failed (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); fork: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); tag: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); upload: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); tagger: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39)"
+        },
+        {
+          "member": "org.springframework:spring-instrument@5.3.39.1-osera-00007",
+          "why": "evidence chain not complete: files: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); evidence: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); signatures: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); document: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); producer: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); verdict: failed (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); fork: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); tag: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); upload: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); tagger: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39)"
+        }
+      ]
+    },
     {
       "set": "dev-finos-osera-forks/patch-angular.js@v1.8.4-osera-00001",
       "members": 14,
@@ -1587,15 +1607,15 @@
         "org.springframework:spring-websocket@5.3.39.1-osera-00007"
       ],
       "state": "held",
-      "held_since": "2026-11-27T12:16:18Z",
+      "held_since": "2026-12-04T13:46:19Z",
       "reasons": [
         {
           "member": "org.springframework:spring-expression@5.3.39.1-osera-00007",
-          "why": "not promoted"
+          "why": "evidence chain not complete: files: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); evidence: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); signatures: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); document: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); producer: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); verdict: failed (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); fork: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); tag: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); upload: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); tagger: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39)"
         },
         {
           "member": "org.springframework:spring-instrument@5.3.39.1-osera-00007",
-          "why": "not promoted"
+          "why": "evidence chain not complete: files: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); evidence: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); signatures: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); document: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); producer: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); verdict: failed (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); fork: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); tag: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); upload: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); tagger: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39)"
         }
       ]
     },
@@ -1886,15 +1906,15 @@
         "org.springframework.graphql:spring-graphql@1.0.6.1-osera-00001"
       ],
       "state": "held",
-      "held_since": "2026-11-24T09:16:49Z",
+      "held_since": "2026-12-04T13:46:19Z",
       "reasons": [
         {
           "member": "org.springframework.graphql:spring-graphql-test@1.0.6.1-osera-00001",
-          "why": "evidence chain not complete: signatures: failed (the jar's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); document: failed (the vulnerability document's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); upload: failed (uploaded by moderne-deploy, the registry says cp-osera-dev-deploy for producer cp-osera-dev)"
+          "why": "evidence chain not complete: signatures: failed (the jar's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); document: failed (the vulnerability document's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); upload: failed (CP-ACCT-001: upload account: moderne-deploy; staging_account: cp-osera-dev-deploy)"
         },
         {
           "member": "org.springframework.graphql:spring-graphql@1.0.6.1-osera-00001",
-          "why": "evidence chain not complete: signatures: failed (the jar's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); document: failed (the vulnerability document's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); upload: failed (uploaded by moderne-deploy, the registry says cp-osera-dev-deploy for producer cp-osera-dev)"
+          "why": "evidence chain not complete: signatures: failed (the jar's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); document: failed (the vulnerability document's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); upload: failed (CP-ACCT-001: upload account: moderne-deploy; staging_account: cp-osera-dev-deploy)"
         }
       ]
     },
@@ -1927,27 +1947,27 @@
         "org.springframework.ldap:spring-ldap-test@2.4.4.1-osera-00001"
       ],
       "state": "held",
-      "held_since": "2026-11-20T14:46:49Z",
+      "held_since": "2026-12-04T13:46:19Z",
       "reasons": [
         {
           "member": "org.springframework.ldap:spring-ldap-core-tiger@2.4.4.1-osera-00001",
-          "why": "evidence chain not complete: signatures: failed (the jar's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); document: failed (the vulnerability document's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); upload: failed (uploaded by moderne-deploy, the registry says cp-osera-dev-deploy for producer cp-osera-dev)"
+          "why": "evidence chain not complete: signatures: failed (the jar's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); document: failed (the vulnerability document's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); upload: failed (CP-ACCT-001: upload account: moderne-deploy; staging_account: cp-osera-dev-deploy)"
         },
         {
           "member": "org.springframework.ldap:spring-ldap-core@2.4.4.1-osera-00001",
-          "why": "evidence chain not complete: signatures: failed (the jar's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); document: failed (the vulnerability document's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); upload: failed (uploaded by moderne-deploy, the registry says cp-osera-dev-deploy for producer cp-osera-dev)"
+          "why": "evidence chain not complete: signatures: failed (the jar's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); document: failed (the vulnerability document's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); upload: failed (CP-ACCT-001: upload account: moderne-deploy; staging_account: cp-osera-dev-deploy)"
         },
         {
           "member": "org.springframework.ldap:spring-ldap-ldif-core@2.4.4.1-osera-00001",
-          "why": "evidence chain not complete: signatures: failed (the jar's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); document: failed (the vulnerability document's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); upload: failed (uploaded by moderne-deploy, the registry says cp-osera-dev-deploy for producer cp-osera-dev)"
+          "why": "evidence chain not complete: signatures: failed (the jar's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); document: failed (the vulnerability document's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); upload: failed (CP-ACCT-001: upload account: moderne-deploy; staging_account: cp-osera-dev-deploy)"
         },
         {
           "member": "org.springframework.ldap:spring-ldap-odm@2.4.4.1-osera-00001",
-          "why": "evidence chain not complete: signatures: failed (the jar's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); document: failed (the vulnerability document's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); upload: failed (uploaded by moderne-deploy, the registry says cp-osera-dev-deploy for producer cp-osera-dev)"
+          "why": "evidence chain not complete: signatures: failed (the jar's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); document: failed (the vulnerability document's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); upload: failed (CP-ACCT-001: upload account: moderne-deploy; staging_account: cp-osera-dev-deploy)"
         },
         {
           "member": "org.springframework.ldap:spring-ldap-test@2.4.4.1-osera-00001",
-          "why": "evidence chain not complete: signatures: failed (the jar's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); document: failed (the vulnerability document's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); upload: failed (uploaded by moderne-deploy, the registry says cp-osera-dev-deploy for producer cp-osera-dev)"
+          "why": "evidence chain not complete: signatures: failed (the jar's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); document: failed (the vulnerability document's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); upload: failed (CP-ACCT-001: upload account: moderne-deploy; staging_account: cp-osera-dev-deploy)"
         }
       ]
     },
@@ -2108,23 +2128,23 @@
         "org.springframework.ws:spring-xml@3.1.8.1-osera-00001"
       ],
       "state": "held",
-      "held_since": "2026-11-20T14:56:48Z",
+      "held_since": "2026-12-04T13:46:19Z",
       "reasons": [
         {
           "member": "org.springframework.ws:spring-ws-security@3.1.8.1-osera-00001",
-          "why": "evidence chain not complete: signatures: failed (the jar's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); document: failed (the vulnerability document's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); upload: failed (uploaded by moderne-deploy, the registry says cp-osera-dev-deploy for producer cp-osera-dev)"
+          "why": "evidence chain not complete: signatures: failed (the jar's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); document: failed (the vulnerability document's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); upload: failed (CP-ACCT-001: upload account: moderne-deploy; staging_account: cp-osera-dev-deploy)"
         },
         {
           "member": "org.springframework.ws:spring-ws-support@3.1.8.1-osera-00001",
-          "why": "evidence chain not complete: signatures: failed (the jar's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); document: failed (the vulnerability document's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); upload: failed (uploaded by moderne-deploy, the registry says cp-osera-dev-deploy for producer cp-osera-dev)"
+          "why": "evidence chain not complete: signatures: failed (the jar's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); document: failed (the vulnerability document's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); upload: failed (CP-ACCT-001: upload account: moderne-deploy; staging_account: cp-osera-dev-deploy)"
         },
         {
           "member": "org.springframework.ws:spring-ws-test@3.1.8.1-osera-00001",
-          "why": "evidence chain not complete: signatures: failed (the jar's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); document: failed (the vulnerability document's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); upload: failed (uploaded by moderne-deploy, the registry says cp-osera-dev-deploy for producer cp-osera-dev)"
+          "why": "evidence chain not complete: signatures: failed (the jar's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); document: failed (the vulnerability document's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); upload: failed (CP-ACCT-001: upload account: moderne-deploy; staging_account: cp-osera-dev-deploy)"
         },
         {
           "member": "org.springframework.ws:spring-xml@3.1.8.1-osera-00001",
-          "why": "evidence chain not complete: signatures: failed (the jar's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); document: failed (the vulnerability document's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); upload: failed (uploaded by moderne-deploy, the registry says cp-osera-dev-deploy for producer cp-osera-dev)"
+          "why": "evidence chain not complete: signatures: failed (the jar's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); document: failed (the vulnerability document's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); upload: failed (CP-ACCT-001: upload account: moderne-deploy; staging_account: cp-osera-dev-deploy)"
         }
       ]
     },
