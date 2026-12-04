@@ -2078,6 +2078,12 @@
    "first_seen": "2026-11-19T07:29:16Z"
   },
   {
+   "cve": "CVE-2026-59281",
+   "library": "org.springframework:spring-web",
+   "version": "5.3.39",
+   "first_seen": "2026-12-04T10:30:05Z"
+  },
+  {
    "cve": "CVE-2026-59286",
    "library": "org.springframework.graphql:spring-graphql",
    "version": "1.0.6",
