@@ -4,9 +4,9 @@
   "author": "OSERA Exchange",
   "role": "the exchange republishing the producers' statements for whole promoted release sets",
   "timestamp": "2026-10-08T10:22:10Z",
-  "last_updated": "2026-11-24T10:25:13Z",
-  "version": 37,
-  "tooling": "osera-feed 6b5c5a98bae51c1bb566baeac647ce7cdda0b664",
+  "last_updated": "2026-12-07T21:49:26Z",
+  "version": 38,
+  "tooling": "osera-feed 2d8149fa2375194afbc8f6f6b696c7417a3ff783",
   "statements": [
     {
       "vulnerability": {
@@ -74,6 +74,22 @@
     },
     {
       "vulnerability": {
+        "name": "CVE-2026-41700",
+        "aliases": [
+          "GHSA-m39w-hqxx-3r48"
+        ]
+      },
+      "timestamp": "2026-11-24T09:11:51Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.springframework.graphql/spring-graphql@1.0.6.1-osera-00001"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "cp-osera-dev"
+    },
+    {
+      "vulnerability": {
         "name": "CVE-2026-41006",
         "aliases": [
           "GHSA-7fxc-486f-32q9"
@@ -115,6 +131,19 @@
       "products": [
         {
           "@id": "pkg:maven/org.springframework.hateoas/spring-hateoas@1.5.6.1-osera-00002"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "cp-osera-dev"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41720"
+      },
+      "timestamp": "2026-11-20T14:38:50Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.springframework.ldap/spring-ldap-core@2.4.4.1-osera-00001"
         }
       ],
       "status": "fixed",
@@ -349,6 +378,22 @@
       "products": [
         {
           "@id": "pkg:maven/org.springframework.security/spring-security-web@5.7.14.1-osera-00005"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "cp-osera-dev"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-40999",
+        "aliases": [
+          "GHSA-whpp-xv3h-rwxf"
+        ]
+      },
+      "timestamp": "2026-11-02T09:23:39Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.springframework.ws/spring-ws-core@3.1.8.1-osera-00001"
         }
       ],
       "status": "fixed",

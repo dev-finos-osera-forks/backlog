@@ -2,15 +2,15 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
   "serialNumber": "urn:uuid:aade1e8b-3533-526b-9035-145fc3e17332",
-  "version": 23,
+  "version": 24,
   "metadata": {
-    "timestamp": "2026-11-24T10:25:13Z",
+    "timestamp": "2026-12-07T21:49:26Z",
     "tools": {
       "components": [
         {
           "type": "application",
           "name": "osera-feed",
-          "version": "6b5c5a98bae51c1bb566baeac647ce7cdda0b664"
+          "version": "2d8149fa2375194afbc8f6f6b696c7417a3ff783"
         }
       ]
     },
@@ -57,6 +57,17 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:maven/org.springframework.graphql/spring-graphql@1.0.6.1-osera-00001",
+      "supplier": {
+        "name": "cp-osera-dev"
+      },
+      "group": "org.springframework.graphql",
+      "name": "spring-graphql",
+      "version": "1.0.6.1-osera-00001",
+      "purl": "pkg:maven/org.springframework.graphql/spring-graphql@1.0.6.1-osera-00001"
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:maven/org.springframework.hateoas/spring-hateoas@1.5.6.1-osera-00001",
       "supplier": {
         "name": "cp-osera-dev"
@@ -76,6 +87,17 @@
       "name": "spring-hateoas",
       "version": "1.5.6.1-osera-00002",
       "purl": "pkg:maven/org.springframework.hateoas/spring-hateoas@1.5.6.1-osera-00002"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.springframework.ldap/spring-ldap-core@2.4.4.1-osera-00001",
+      "supplier": {
+        "name": "cp-osera-dev"
+      },
+      "group": "org.springframework.ldap",
+      "name": "spring-ldap-core",
+      "version": "2.4.4.1-osera-00001",
+      "purl": "pkg:maven/org.springframework.ldap/spring-ldap-core@2.4.4.1-osera-00001"
     },
     {
       "type": "library",
@@ -186,6 +208,17 @@
       "name": "spring-security-web",
       "version": "5.7.14.1-osera-00005",
       "purl": "pkg:maven/org.springframework.security/spring-security-web@5.7.14.1-osera-00005"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.springframework.ws/spring-ws-core@3.1.8.1-osera-00001",
+      "supplier": {
+        "name": "cp-osera-dev"
+      },
+      "group": "org.springframework.ws",
+      "name": "spring-ws-core",
+      "version": "3.1.8.1-osera-00001",
+      "purl": "pkg:maven/org.springframework.ws/spring-ws-core@3.1.8.1-osera-00001"
     },
     {
       "type": "library",
@@ -1119,6 +1152,32 @@
       ]
     },
     {
+      "bom-ref": "CVE-2026-41700 on pkg:maven/org.springframework.graphql/spring-graphql@1.0.6.1-osera-00001",
+      "id": "CVE-2026-41700",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41700"
+      },
+      "references": [
+        {
+          "id": "GHSA-m39w-hqxx-3r48",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-m39w-hqxx-3r48"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-11-24T09:11:51Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework.graphql/spring-graphql@1.0.6.1-osera-00001"
+        }
+      ]
+    },
+    {
       "bom-ref": "CVE-2026-41006 on pkg:maven/org.springframework.hateoas/spring-hateoas@1.5.6.1-osera-00001",
       "id": "CVE-2026-41006",
       "source": {
@@ -1193,6 +1252,23 @@
       "affects": [
         {
           "ref": "pkg:maven/org.springframework.hateoas/spring-hateoas@1.5.6.1-osera-00002"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-41720 on pkg:maven/org.springframework.ldap/spring-ldap-core@2.4.4.1-osera-00001",
+      "id": "CVE-2026-41720",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41720"
+      },
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-11-20T14:38:50Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework.ldap/spring-ldap-core@2.4.4.1-osera-00001"
         }
       ]
     },
@@ -1565,6 +1641,32 @@
       "affects": [
         {
           "ref": "pkg:maven/org.springframework.security/spring-security-web@5.7.14.1-osera-00005"
+        }
+      ]
+    },
+    {
+      "bom-ref": "CVE-2026-40999 on pkg:maven/org.springframework.ws/spring-ws-core@3.1.8.1-osera-00001",
+      "id": "CVE-2026-40999",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40999"
+      },
+      "references": [
+        {
+          "id": "GHSA-whpp-xv3h-rwxf",
+          "source": {
+            "name": "GitHub Advisories",
+            "url": "https://github.com/advisories/GHSA-whpp-xv3h-rwxf"
+          }
+        }
+      ],
+      "analysis": {
+        "state": "resolved_with_pedigree",
+        "firstIssued": "2026-11-02T09:23:39Z"
+      },
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework.ws/spring-ws-core@3.1.8.1-osera-00001"
         }
       ]
     },

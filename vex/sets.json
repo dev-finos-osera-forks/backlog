@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T13:46:19Z",
-  "feed_version": 37,
+  "generated_at": "2026-12-07T21:49:26Z",
+  "feed_version": 38,
   "sets": [
     {
       "set": "dev-finos-osera-forks/@",
@@ -1905,18 +1905,8 @@
         "org.springframework.graphql:spring-graphql-test@1.0.6.1-osera-00001",
         "org.springframework.graphql:spring-graphql@1.0.6.1-osera-00001"
       ],
-      "state": "held",
-      "held_since": "2026-12-04T13:46:19Z",
-      "reasons": [
-        {
-          "member": "org.springframework.graphql:spring-graphql-test@1.0.6.1-osera-00001",
-          "why": "evidence chain not complete: signatures: failed (the jar's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); document: failed (the vulnerability document's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); upload: failed (CP-ACCT-001: upload account: moderne-deploy; staging_account: cp-osera-dev-deploy)"
-        },
-        {
-          "member": "org.springframework.graphql:spring-graphql@1.0.6.1-osera-00001",
-          "why": "evidence chain not complete: signatures: failed (the jar's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); document: failed (the vulnerability document's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); upload: failed (CP-ACCT-001: upload account: moderne-deploy; staging_account: cp-osera-dev-deploy)"
-        }
-      ]
+      "state": "in the feed",
+      "statements": 1
     },
     {
       "set": "dev-finos-osera-forks/patch-spring-hateoas@v1.5.6.1-osera-00001",
@@ -1946,30 +1936,8 @@
         "org.springframework.ldap:spring-ldap-odm@2.4.4.1-osera-00001",
         "org.springframework.ldap:spring-ldap-test@2.4.4.1-osera-00001"
       ],
-      "state": "held",
-      "held_since": "2026-12-04T13:46:19Z",
-      "reasons": [
-        {
-          "member": "org.springframework.ldap:spring-ldap-core-tiger@2.4.4.1-osera-00001",
-          "why": "evidence chain not complete: signatures: failed (the jar's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); document: failed (the vulnerability document's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); upload: failed (CP-ACCT-001: upload account: moderne-deploy; staging_account: cp-osera-dev-deploy)"
-        },
-        {
-          "member": "org.springframework.ldap:spring-ldap-core@2.4.4.1-osera-00001",
-          "why": "evidence chain not complete: signatures: failed (the jar's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); document: failed (the vulnerability document's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); upload: failed (CP-ACCT-001: upload account: moderne-deploy; staging_account: cp-osera-dev-deploy)"
-        },
-        {
-          "member": "org.springframework.ldap:spring-ldap-ldif-core@2.4.4.1-osera-00001",
-          "why": "evidence chain not complete: signatures: failed (the jar's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); document: failed (the vulnerability document's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); upload: failed (CP-ACCT-001: upload account: moderne-deploy; staging_account: cp-osera-dev-deploy)"
-        },
-        {
-          "member": "org.springframework.ldap:spring-ldap-odm@2.4.4.1-osera-00001",
-          "why": "evidence chain not complete: signatures: failed (the jar's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); document: failed (the vulnerability document's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); upload: failed (CP-ACCT-001: upload account: moderne-deploy; staging_account: cp-osera-dev-deploy)"
-        },
-        {
-          "member": "org.springframework.ldap:spring-ldap-test@2.4.4.1-osera-00001",
-          "why": "evidence chain not complete: signatures: failed (the jar's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); document: failed (the vulnerability document's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); upload: failed (CP-ACCT-001: upload account: moderne-deploy; staging_account: cp-osera-dev-deploy)"
-        }
-      ]
+      "state": "in the feed",
+      "statements": 1
     },
     {
       "set": "dev-finos-osera-forks/patch-spring-security@v5.7.14.1-osera-00001",
@@ -2127,26 +2095,8 @@
         "org.springframework.ws:spring-ws@3.1.8.1-osera-00001",
         "org.springframework.ws:spring-xml@3.1.8.1-osera-00001"
       ],
-      "state": "held",
-      "held_since": "2026-12-04T13:46:19Z",
-      "reasons": [
-        {
-          "member": "org.springframework.ws:spring-ws-security@3.1.8.1-osera-00001",
-          "why": "evidence chain not complete: signatures: failed (the jar's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); document: failed (the vulnerability document's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); upload: failed (CP-ACCT-001: upload account: moderne-deploy; staging_account: cp-osera-dev-deploy)"
-        },
-        {
-          "member": "org.springframework.ws:spring-ws-support@3.1.8.1-osera-00001",
-          "why": "evidence chain not complete: signatures: failed (the jar's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); document: failed (the vulnerability document's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); upload: failed (CP-ACCT-001: upload account: moderne-deploy; staging_account: cp-osera-dev-deploy)"
-        },
-        {
-          "member": "org.springframework.ws:spring-ws-test@3.1.8.1-osera-00001",
-          "why": "evidence chain not complete: signatures: failed (the jar's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); document: failed (the vulnerability document's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); upload: failed (CP-ACCT-001: upload account: moderne-deploy; staging_account: cp-osera-dev-deploy)"
-        },
-        {
-          "member": "org.springframework.ws:spring-xml@3.1.8.1-osera-00001",
-          "why": "evidence chain not complete: signatures: failed (the jar's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); document: failed (the vulnerability document's .asc does not verify against key A0AB853A26E4B5EE8C2CAA1C670DB752F6C7F198 (producer cp-osera-dev): openpgp: signature made by unknown entity); upload: failed (CP-ACCT-001: upload account: moderne-deploy; staging_account: cp-osera-dev-deploy)"
-        }
-      ]
+      "state": "in the feed",
+      "statements": 1
     },
     {
       "set": "dev-finos-osera-forks/patch-vue-i18n@v11.3.3-osera-00001",
