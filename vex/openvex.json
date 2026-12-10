@@ -4,8 +4,8 @@
   "author": "OSERA Exchange",
   "role": "the exchange republishing the producers' statements for whole promoted release sets",
   "timestamp": "2026-10-08T10:22:10Z",
-  "last_updated": "2026-12-07T21:49:26Z",
-  "version": 38,
+  "last_updated": "2026-12-10T15:59:16Z",
+  "version": 39,
   "tooling": "osera-feed 2d8149fa2375194afbc8f6f6b696c7417a3ff783",
   "statements": [
     {
@@ -3059,6 +3059,22 @@
       "products": [
         {
           "@id": "pkg:npm/glob-parent@3.1.1-osera-00001"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-47935",
+        "aliases": [
+          "GHSA-44fp-w29j-9vj5"
+        ]
+      },
+      "timestamp": "2026-12-10T15:56:05Z",
+      "products": [
+        {
+          "@id": "pkg:npm/multer@1.4.5-osera-00001"
         }
       ],
       "status": "fixed",
