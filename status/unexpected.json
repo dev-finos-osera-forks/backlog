@@ -86,6 +86,40 @@
       "first_seen": "2026-12-10T16:56:20Z"
     },
     {
+      "coordinate": "@angular/forms@19.2.26-osera-00001",
+      "library": "@angular/forms",
+      "base": "19.2.25",
+      "reason": "not listed by any line",
+      "lines": [],
+      "same_group_on": [
+        "crypto-js-4.1.x",
+        "jsonwebtoken-8.5.x",
+        "lodash-4.17.x",
+        "lodash-4.18.x",
+        "pacote-11.2.x",
+        "requests-2.34.x"
+      ],
+      "words": "@angular/forms@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of crypto-js-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, requests-2.34.x, so the graph there may have a hole",
+      "first_seen": "2026-12-10T17:17:20Z"
+    },
+    {
+      "coordinate": "@angular/platform-browser-dynamic@19.2.26-osera-00001",
+      "library": "@angular/platform-browser-dynamic",
+      "base": "19.2.25",
+      "reason": "not listed by any line",
+      "lines": [],
+      "same_group_on": [
+        "crypto-js-4.1.x",
+        "jsonwebtoken-8.5.x",
+        "lodash-4.17.x",
+        "lodash-4.18.x",
+        "pacote-11.2.x",
+        "requests-2.34.x"
+      ],
+      "words": "@angular/platform-browser-dynamic@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of crypto-js-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, requests-2.34.x, so the graph there may have a hole",
+      "first_seen": "2026-12-10T17:17:20Z"
+    },
+    {
       "coordinate": "@angular/platform-browser@19.2.26-osera-00001",
       "library": "@angular/platform-browser",
       "base": "19.2.25",
@@ -101,6 +135,23 @@
       ],
       "words": "@angular/platform-browser@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of crypto-js-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-12-10T17:01:20Z"
+    },
+    {
+      "coordinate": "@angular/platform-server@19.2.26-osera-00001",
+      "library": "@angular/platform-server",
+      "base": "19.2.25",
+      "reason": "not listed by any line",
+      "lines": [],
+      "same_group_on": [
+        "crypto-js-4.1.x",
+        "jsonwebtoken-8.5.x",
+        "lodash-4.17.x",
+        "lodash-4.18.x",
+        "pacote-11.2.x",
+        "requests-2.34.x"
+      ],
+      "words": "@angular/platform-server@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of crypto-js-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, requests-2.34.x, so the graph there may have a hole",
+      "first_seen": "2026-12-10T17:17:20Z"
     },
     {
       "coordinate": "@intlify/core-base@11.3.3-osera-00001",
