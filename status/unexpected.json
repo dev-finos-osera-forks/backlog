@@ -1,6 +1,23 @@
 {
   "artifacts": [
     {
+      "coordinate": "@angular/animations@19.2.26-osera-00001",
+      "library": "@angular/animations",
+      "base": "19.2.25",
+      "reason": "not listed by any line",
+      "lines": [],
+      "same_group_on": [
+        "crypto-js-4.1.x",
+        "jsonwebtoken-8.5.x",
+        "lodash-4.17.x",
+        "lodash-4.18.x",
+        "pacote-11.2.x",
+        "requests-2.34.x"
+      ],
+      "words": "@angular/animations@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of crypto-js-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, requests-2.34.x, so the graph there may have a hole",
+      "first_seen": "2026-12-10T16:51:20Z"
+    },
+    {
       "coordinate": "@angular/common@19.2.26-osera-00001",
       "library": "@angular/common",
       "base": "19.2.25",
