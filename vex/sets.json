@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T16:19:18Z",
+  "generated_at": "2026-12-10T16:39:16Z",
   "feed_version": 40,
   "sets": [
     {
@@ -43,6 +43,21 @@
       ],
       "state": "in the feed",
       "statements": 1
+    },
+    {
+      "set": "dev-finos-osera-forks/patch-angular@v19.2.26-osera-00001",
+      "members": 1,
+      "coordinates": [
+        "@angular/common@19.2.26-osera-00001"
+      ],
+      "state": "held",
+      "held_since": "2026-12-10T16:39:16Z",
+      "reasons": [
+        {
+          "member": "@angular/common@19.2.26-osera-00001",
+          "why": "release record not read: the verdict of @angular/common@19.2.26-osera-00001 speaks for npm/@angular:common@19.2.26-osera-00001"
+        }
+      ]
     },
     {
       "set": "dev-finos-osera-forks/patch-crypto-js@v4.1.2-osera-00001",
