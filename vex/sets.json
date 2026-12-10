@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T12:19:15Z",
-  "feed_version": 38,
+  "generated_at": "2026-12-10T15:59:16Z",
+  "feed_version": 39,
   "sets": [
     {
       "set": "dev-finos-osera-forks/@",
@@ -542,6 +542,15 @@
       ],
       "state": "in the feed",
       "statements": 2
+    },
+    {
+      "set": "dev-finos-osera-forks/patch-multer@v1.4.5-osera-00001",
+      "members": 1,
+      "coordinates": [
+        "multer@1.4.5-osera-00001"
+      ],
+      "state": "in the feed",
+      "statements": 1
     },
     {
       "set": "dev-finos-osera-forks/patch-reactor-addons@v3.4.11.1-osera-00001",
