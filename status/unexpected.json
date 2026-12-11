@@ -62,9 +62,12 @@
         "lxml-6.0.x",
         "oauthlib-3.3.x",
         "oauthlib-4.0.x",
+        "pillow-12.2.x",
+        "pillow-12.3.x",
+        "pyasn1-0.6.x",
         "requests-2.34.x"
       ],
-      "words": "@angular/animations@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@angular/animations@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, pillow-12.2.x, pillow-12.3.x, pyasn1-0.6.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-12-10T16:51:20Z"
     },
     {
@@ -129,9 +132,12 @@
         "lxml-6.0.x",
         "oauthlib-3.3.x",
         "oauthlib-4.0.x",
+        "pillow-12.2.x",
+        "pillow-12.3.x",
+        "pyasn1-0.6.x",
         "requests-2.34.x"
       ],
-      "words": "@angular/common@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@angular/common@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, pillow-12.2.x, pillow-12.3.x, pyasn1-0.6.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-12-10T16:36:20Z"
     },
     {
@@ -196,9 +202,12 @@
         "lxml-6.0.x",
         "oauthlib-3.3.x",
         "oauthlib-4.0.x",
+        "pillow-12.2.x",
+        "pillow-12.3.x",
+        "pyasn1-0.6.x",
         "requests-2.34.x"
       ],
-      "words": "@angular/compiler-cli@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@angular/compiler-cli@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, pillow-12.2.x, pillow-12.3.x, pyasn1-0.6.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-12-10T16:46:20Z"
     },
     {
@@ -263,9 +272,12 @@
         "lxml-6.0.x",
         "oauthlib-3.3.x",
         "oauthlib-4.0.x",
+        "pillow-12.2.x",
+        "pillow-12.3.x",
+        "pyasn1-0.6.x",
         "requests-2.34.x"
       ],
-      "words": "@angular/compiler@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@angular/compiler@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, pillow-12.2.x, pillow-12.3.x, pyasn1-0.6.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-12-10T16:42:01Z"
     },
     {
@@ -330,9 +342,12 @@
         "lxml-6.0.x",
         "oauthlib-3.3.x",
         "oauthlib-4.0.x",
+        "pillow-12.2.x",
+        "pillow-12.3.x",
+        "pyasn1-0.6.x",
         "requests-2.34.x"
       ],
-      "words": "@angular/core@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@angular/core@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, pillow-12.2.x, pillow-12.3.x, pyasn1-0.6.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-12-10T17:46:20Z"
     },
     {
@@ -397,9 +412,12 @@
         "lxml-6.0.x",
         "oauthlib-3.3.x",
         "oauthlib-4.0.x",
+        "pillow-12.2.x",
+        "pillow-12.3.x",
+        "pyasn1-0.6.x",
         "requests-2.34.x"
       ],
-      "words": "@angular/elements@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@angular/elements@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, pillow-12.2.x, pillow-12.3.x, pyasn1-0.6.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-12-10T16:56:20Z"
     },
     {
@@ -464,9 +482,12 @@
         "lxml-6.0.x",
         "oauthlib-3.3.x",
         "oauthlib-4.0.x",
+        "pillow-12.2.x",
+        "pillow-12.3.x",
+        "pyasn1-0.6.x",
         "requests-2.34.x"
       ],
-      "words": "@angular/forms@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@angular/forms@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, pillow-12.2.x, pillow-12.3.x, pyasn1-0.6.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-12-10T17:17:20Z"
     },
     {
@@ -531,9 +552,12 @@
         "lxml-6.0.x",
         "oauthlib-3.3.x",
         "oauthlib-4.0.x",
+        "pillow-12.2.x",
+        "pillow-12.3.x",
+        "pyasn1-0.6.x",
         "requests-2.34.x"
       ],
-      "words": "@angular/language-service@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@angular/language-service@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, pillow-12.2.x, pillow-12.3.x, pyasn1-0.6.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-12-10T17:31:23Z"
     },
     {
@@ -598,9 +622,12 @@
         "lxml-6.0.x",
         "oauthlib-3.3.x",
         "oauthlib-4.0.x",
+        "pillow-12.2.x",
+        "pillow-12.3.x",
+        "pyasn1-0.6.x",
         "requests-2.34.x"
       ],
-      "words": "@angular/localize@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@angular/localize@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, pillow-12.2.x, pillow-12.3.x, pyasn1-0.6.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-12-10T17:36:20Z"
     },
     {
@@ -665,9 +692,12 @@
         "lxml-6.0.x",
         "oauthlib-3.3.x",
         "oauthlib-4.0.x",
+        "pillow-12.2.x",
+        "pillow-12.3.x",
+        "pyasn1-0.6.x",
         "requests-2.34.x"
       ],
-      "words": "@angular/platform-browser-dynamic@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@angular/platform-browser-dynamic@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, pillow-12.2.x, pillow-12.3.x, pyasn1-0.6.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-12-10T17:17:20Z"
     },
     {
@@ -732,9 +762,12 @@
         "lxml-6.0.x",
         "oauthlib-3.3.x",
         "oauthlib-4.0.x",
+        "pillow-12.2.x",
+        "pillow-12.3.x",
+        "pyasn1-0.6.x",
         "requests-2.34.x"
       ],
-      "words": "@angular/platform-browser@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@angular/platform-browser@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, pillow-12.2.x, pillow-12.3.x, pyasn1-0.6.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-12-10T17:01:20Z"
     },
     {
@@ -799,9 +832,12 @@
         "lxml-6.0.x",
         "oauthlib-3.3.x",
         "oauthlib-4.0.x",
+        "pillow-12.2.x",
+        "pillow-12.3.x",
+        "pyasn1-0.6.x",
         "requests-2.34.x"
       ],
-      "words": "@angular/platform-server@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@angular/platform-server@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, pillow-12.2.x, pillow-12.3.x, pyasn1-0.6.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-12-10T17:17:20Z"
     },
     {
@@ -866,9 +902,12 @@
         "lxml-6.0.x",
         "oauthlib-3.3.x",
         "oauthlib-4.0.x",
+        "pillow-12.2.x",
+        "pillow-12.3.x",
+        "pyasn1-0.6.x",
         "requests-2.34.x"
       ],
-      "words": "@angular/router@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@angular/router@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, pillow-12.2.x, pillow-12.3.x, pyasn1-0.6.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-12-10T17:26:20Z"
     },
     {
@@ -933,9 +972,12 @@
         "lxml-6.0.x",
         "oauthlib-3.3.x",
         "oauthlib-4.0.x",
+        "pillow-12.2.x",
+        "pillow-12.3.x",
+        "pyasn1-0.6.x",
         "requests-2.34.x"
       ],
-      "words": "@angular/service-worker@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@angular/service-worker@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, pillow-12.2.x, pillow-12.3.x, pyasn1-0.6.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-12-10T17:41:20Z"
     },
     {
@@ -1000,9 +1042,12 @@
         "lxml-6.0.x",
         "oauthlib-3.3.x",
         "oauthlib-4.0.x",
+        "pillow-12.2.x",
+        "pillow-12.3.x",
+        "pyasn1-0.6.x",
         "requests-2.34.x"
       ],
-      "words": "@angular/upgrade@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@angular/upgrade@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, pillow-12.2.x, pillow-12.3.x, pyasn1-0.6.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-12-10T17:21:20Z"
     },
     {
@@ -1067,9 +1112,12 @@
         "lxml-6.0.x",
         "oauthlib-3.3.x",
         "oauthlib-4.0.x",
+        "pillow-12.2.x",
+        "pillow-12.3.x",
+        "pyasn1-0.6.x",
         "requests-2.34.x"
       ],
-      "words": "@intlify/core-base@11.3.3-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@intlify/core-base@11.3.3-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, pillow-12.2.x, pillow-12.3.x, pyasn1-0.6.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-24T10:15:14Z"
     },
     {
@@ -1134,9 +1182,12 @@
         "lxml-6.0.x",
         "oauthlib-3.3.x",
         "oauthlib-4.0.x",
+        "pillow-12.2.x",
+        "pillow-12.3.x",
+        "pyasn1-0.6.x",
         "requests-2.34.x"
       ],
-      "words": "@intlify/core-base@11.3.3-osera-00002: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@intlify/core-base@11.3.3-osera-00002: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, pillow-12.2.x, pillow-12.3.x, pyasn1-0.6.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-24T10:15:14Z"
     },
     {
@@ -1201,9 +1252,12 @@
         "lxml-6.0.x",
         "oauthlib-3.3.x",
         "oauthlib-4.0.x",
+        "pillow-12.2.x",
+        "pillow-12.3.x",
+        "pyasn1-0.6.x",
         "requests-2.34.x"
       ],
-      "words": "@intlify/core@11.3.3-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@intlify/core@11.3.3-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, pillow-12.2.x, pillow-12.3.x, pyasn1-0.6.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-24T10:15:14Z"
     },
     {
@@ -1268,9 +1322,12 @@
         "lxml-6.0.x",
         "oauthlib-3.3.x",
         "oauthlib-4.0.x",
+        "pillow-12.2.x",
+        "pillow-12.3.x",
+        "pyasn1-0.6.x",
         "requests-2.34.x"
       ],
-      "words": "@intlify/core@11.3.3-osera-00002: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@intlify/core@11.3.3-osera-00002: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, pillow-12.2.x, pillow-12.3.x, pyasn1-0.6.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-24T10:15:14Z"
     },
     {
@@ -1335,9 +1392,12 @@
         "lxml-6.0.x",
         "oauthlib-3.3.x",
         "oauthlib-4.0.x",
+        "pillow-12.2.x",
+        "pillow-12.3.x",
+        "pyasn1-0.6.x",
         "requests-2.34.x"
       ],
-      "words": "@intlify/devtools-types@11.3.3-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@intlify/devtools-types@11.3.3-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, pillow-12.2.x, pillow-12.3.x, pyasn1-0.6.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-24T10:15:14Z"
     },
     {
@@ -1402,9 +1462,12 @@
         "lxml-6.0.x",
         "oauthlib-3.3.x",
         "oauthlib-4.0.x",
+        "pillow-12.2.x",
+        "pillow-12.3.x",
+        "pyasn1-0.6.x",
         "requests-2.34.x"
       ],
-      "words": "@intlify/devtools-types@11.3.3-osera-00002: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@intlify/devtools-types@11.3.3-osera-00002: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, pillow-12.2.x, pillow-12.3.x, pyasn1-0.6.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-24T10:15:14Z"
     },
     {
@@ -1469,9 +1532,12 @@
         "lxml-6.0.x",
         "oauthlib-3.3.x",
         "oauthlib-4.0.x",
+        "pillow-12.2.x",
+        "pillow-12.3.x",
+        "pyasn1-0.6.x",
         "requests-2.34.x"
       ],
-      "words": "@intlify/message-compiler@11.3.3-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@intlify/message-compiler@11.3.3-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, pillow-12.2.x, pillow-12.3.x, pyasn1-0.6.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-24T10:15:14Z"
     },
     {
@@ -1536,9 +1602,12 @@
         "lxml-6.0.x",
         "oauthlib-3.3.x",
         "oauthlib-4.0.x",
+        "pillow-12.2.x",
+        "pillow-12.3.x",
+        "pyasn1-0.6.x",
         "requests-2.34.x"
       ],
-      "words": "@intlify/message-compiler@11.3.3-osera-00002: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@intlify/message-compiler@11.3.3-osera-00002: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, pillow-12.2.x, pillow-12.3.x, pyasn1-0.6.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-24T10:15:14Z"
     },
     {
@@ -1603,9 +1672,12 @@
         "lxml-6.0.x",
         "oauthlib-3.3.x",
         "oauthlib-4.0.x",
+        "pillow-12.2.x",
+        "pillow-12.3.x",
+        "pyasn1-0.6.x",
         "requests-2.34.x"
       ],
-      "words": "@intlify/shared@11.3.3-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@intlify/shared@11.3.3-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, pillow-12.2.x, pillow-12.3.x, pyasn1-0.6.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-24T10:15:14Z"
     },
     {
@@ -1670,9 +1742,12 @@
         "lxml-6.0.x",
         "oauthlib-3.3.x",
         "oauthlib-4.0.x",
+        "pillow-12.2.x",
+        "pillow-12.3.x",
+        "pyasn1-0.6.x",
         "requests-2.34.x"
       ],
-      "words": "@intlify/shared@11.3.3-osera-00002: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@intlify/shared@11.3.3-osera-00002: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, pillow-12.2.x, pillow-12.3.x, pyasn1-0.6.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-24T10:15:14Z"
     },
     {
@@ -1737,9 +1812,12 @@
         "lxml-6.0.x",
         "oauthlib-3.3.x",
         "oauthlib-4.0.x",
+        "pillow-12.2.x",
+        "pillow-12.3.x",
+        "pyasn1-0.6.x",
         "requests-2.34.x"
       ],
-      "words": "@intlify/vue-i18n-core@11.3.3-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@intlify/vue-i18n-core@11.3.3-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, pillow-12.2.x, pillow-12.3.x, pyasn1-0.6.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-24T10:15:14Z"
     },
     {
@@ -1804,9 +1882,12 @@
         "lxml-6.0.x",
         "oauthlib-3.3.x",
         "oauthlib-4.0.x",
+        "pillow-12.2.x",
+        "pillow-12.3.x",
+        "pyasn1-0.6.x",
         "requests-2.34.x"
       ],
-      "words": "@intlify/vue-i18n-core@11.3.3-osera-00002: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@intlify/vue-i18n-core@11.3.3-osera-00002: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, pillow-12.2.x, pillow-12.3.x, pyasn1-0.6.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-24T10:15:14Z"
     },
     {
@@ -1871,9 +1952,12 @@
         "lxml-6.0.x",
         "oauthlib-3.3.x",
         "oauthlib-4.0.x",
+        "pillow-12.2.x",
+        "pillow-12.3.x",
+        "pyasn1-0.6.x",
         "requests-2.34.x"
       ],
-      "words": "angular-animate@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "angular-animate@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, pillow-12.2.x, pillow-12.3.x, pyasn1-0.6.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-10T16:01:11Z"
     },
     {
@@ -1938,9 +2022,12 @@
         "lxml-6.0.x",
         "oauthlib-3.3.x",
         "oauthlib-4.0.x",
+        "pillow-12.2.x",
+        "pillow-12.3.x",
+        "pyasn1-0.6.x",
         "requests-2.34.x"
       ],
-      "words": "angular-aria@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "angular-aria@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, pillow-12.2.x, pillow-12.3.x, pyasn1-0.6.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-10T16:06:43Z"
     },
     {
@@ -2005,9 +2092,12 @@
         "lxml-6.0.x",
         "oauthlib-3.3.x",
         "oauthlib-4.0.x",
+        "pillow-12.2.x",
+        "pillow-12.3.x",
+        "pyasn1-0.6.x",
         "requests-2.34.x"
       ],
-      "words": "angular-cookies@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "angular-cookies@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, pillow-12.2.x, pillow-12.3.x, pyasn1-0.6.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-10T16:11:43Z"
     },
     {
@@ -2072,9 +2162,12 @@
         "lxml-6.0.x",
         "oauthlib-3.3.x",
         "oauthlib-4.0.x",
+        "pillow-12.2.x",
+        "pillow-12.3.x",
+        "pyasn1-0.6.x",
         "requests-2.34.x"
       ],
-      "words": "angular-i18n@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "angular-i18n@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, pillow-12.2.x, pillow-12.3.x, pyasn1-0.6.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-10T16:19:44Z"
     },
     {
@@ -2139,9 +2232,12 @@
         "lxml-6.0.x",
         "oauthlib-3.3.x",
         "oauthlib-4.0.x",
+        "pillow-12.2.x",
+        "pillow-12.3.x",
+        "pyasn1-0.6.x",
         "requests-2.34.x"
       ],
-      "words": "angular-loader@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "angular-loader@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, pillow-12.2.x, pillow-12.3.x, pyasn1-0.6.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-10T16:21:38Z"
     },
     {
@@ -2206,9 +2302,12 @@
         "lxml-6.0.x",
         "oauthlib-3.3.x",
         "oauthlib-4.0.x",
+        "pillow-12.2.x",
+        "pillow-12.3.x",
+        "pyasn1-0.6.x",
         "requests-2.34.x"
       ],
-      "words": "angular-message-format@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "angular-message-format@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, pillow-12.2.x, pillow-12.3.x, pyasn1-0.6.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-10T16:27:11Z"
     },
     {
@@ -2273,9 +2372,12 @@
         "lxml-6.0.x",
         "oauthlib-3.3.x",
         "oauthlib-4.0.x",
+        "pillow-12.2.x",
+        "pillow-12.3.x",
+        "pyasn1-0.6.x",
         "requests-2.34.x"
       ],
-      "words": "angular-messages@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "angular-messages@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, pillow-12.2.x, pillow-12.3.x, pyasn1-0.6.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-10T16:31:43Z"
     },
     {
@@ -2340,9 +2442,12 @@
         "lxml-6.0.x",
         "oauthlib-3.3.x",
         "oauthlib-4.0.x",
+        "pillow-12.2.x",
+        "pillow-12.3.x",
+        "pyasn1-0.6.x",
         "requests-2.34.x"
       ],
-      "words": "angular-mocks@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "angular-mocks@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, pillow-12.2.x, pillow-12.3.x, pyasn1-0.6.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-10T16:36:08Z"
     },
     {
@@ -2407,9 +2512,12 @@
         "lxml-6.0.x",
         "oauthlib-3.3.x",
         "oauthlib-4.0.x",
+        "pillow-12.2.x",
+        "pillow-12.3.x",
+        "pyasn1-0.6.x",
         "requests-2.34.x"
       ],
-      "words": "angular-parse-ext@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "angular-parse-ext@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, pillow-12.2.x, pillow-12.3.x, pyasn1-0.6.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-10T16:41:41Z"
     },
     {
@@ -2474,9 +2582,12 @@
         "lxml-6.0.x",
         "oauthlib-3.3.x",
         "oauthlib-4.0.x",
+        "pillow-12.2.x",
+        "pillow-12.3.x",
+        "pyasn1-0.6.x",
         "requests-2.34.x"
       ],
-      "words": "angular-resource@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "angular-resource@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, pillow-12.2.x, pillow-12.3.x, pyasn1-0.6.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-10T16:46:43Z"
     },
     {
@@ -2541,9 +2652,12 @@
         "lxml-6.0.x",
         "oauthlib-3.3.x",
         "oauthlib-4.0.x",
+        "pillow-12.2.x",
+        "pillow-12.3.x",
+        "pyasn1-0.6.x",
         "requests-2.34.x"
       ],
-      "words": "angular-route@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "angular-route@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, pillow-12.2.x, pillow-12.3.x, pyasn1-0.6.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-10T16:52:12Z"
     },
     {
@@ -2608,9 +2722,12 @@
         "lxml-6.0.x",
         "oauthlib-3.3.x",
         "oauthlib-4.0.x",
+        "pillow-12.2.x",
+        "pillow-12.3.x",
+        "pyasn1-0.6.x",
         "requests-2.34.x"
       ],
-      "words": "angular-sanitize@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "angular-sanitize@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, pillow-12.2.x, pillow-12.3.x, pyasn1-0.6.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-10T16:56:43Z"
     },
     {
@@ -2675,9 +2792,12 @@
         "lxml-6.0.x",
         "oauthlib-3.3.x",
         "oauthlib-4.0.x",
+        "pillow-12.2.x",
+        "pillow-12.3.x",
+        "pyasn1-0.6.x",
         "requests-2.34.x"
       ],
-      "words": "angular-touch@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "angular-touch@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, pillow-12.2.x, pillow-12.3.x, pyasn1-0.6.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-10T17:01:44Z"
     },
     {
@@ -2742,9 +2862,12 @@
         "lxml-6.0.x",
         "oauthlib-3.3.x",
         "oauthlib-4.0.x",
+        "pillow-12.2.x",
+        "pillow-12.3.x",
+        "pyasn1-0.6.x",
         "requests-2.34.x"
       ],
-      "words": "angular@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "angular@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, pillow-12.2.x, pillow-12.3.x, pyasn1-0.6.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-10T17:07:17Z"
     },
     {
@@ -7401,9 +7524,12 @@
         "lxml-6.0.x",
         "oauthlib-3.3.x",
         "oauthlib-4.0.x",
+        "pillow-12.2.x",
+        "pillow-12.3.x",
+        "pyasn1-0.6.x",
         "requests-2.34.x"
       ],
-      "words": "multer@1.4.5-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "multer@1.4.5-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, pillow-12.2.x, pillow-12.3.x, pyasn1-0.6.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-12-10T15:56:20Z"
     },
     {
@@ -7468,9 +7594,12 @@
         "lxml-6.0.x",
         "oauthlib-3.3.x",
         "oauthlib-4.0.x",
+        "pillow-12.2.x",
+        "pillow-12.3.x",
+        "pyasn1-0.6.x",
         "requests-2.34.x"
       ],
-      "words": "node-forge@1.3.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "node-forge@1.3.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, pillow-12.2.x, pillow-12.3.x, pyasn1-0.6.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-12-10T16:16:20Z"
     },
     {
@@ -7700,9 +7829,12 @@
         "lxml-6.0.x",
         "oauthlib-3.3.x",
         "oauthlib-4.0.x",
+        "pillow-12.2.x",
+        "pillow-12.3.x",
+        "pyasn1-0.6.x",
         "requests-2.34.x"
       ],
-      "words": "petite-vue-i18n@11.3.3-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "petite-vue-i18n@11.3.3-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, pillow-12.2.x, pillow-12.3.x, pyasn1-0.6.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-10T12:56:43Z"
     },
     {
@@ -7767,9 +7899,12 @@
         "lxml-6.0.x",
         "oauthlib-3.3.x",
         "oauthlib-4.0.x",
+        "pillow-12.2.x",
+        "pillow-12.3.x",
+        "pyasn1-0.6.x",
         "requests-2.34.x"
       ],
-      "words": "petite-vue-i18n@11.3.3-osera-00002: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "petite-vue-i18n@11.3.3-osera-00002: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, pillow-12.2.x, pillow-12.3.x, pyasn1-0.6.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-10T13:36:43Z"
     },
     {
@@ -7834,9 +7969,12 @@
         "lxml-6.0.x",
         "oauthlib-3.3.x",
         "oauthlib-4.0.x",
+        "pillow-12.2.x",
+        "pillow-12.3.x",
+        "pyasn1-0.6.x",
         "requests-2.34.x"
       ],
-      "words": "vue-i18n@11.3.3-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "vue-i18n@11.3.3-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, pillow-12.2.x, pillow-12.3.x, pyasn1-0.6.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-10T13:11:43Z"
     },
     {
@@ -7901,9 +8039,12 @@
         "lxml-6.0.x",
         "oauthlib-3.3.x",
         "oauthlib-4.0.x",
+        "pillow-12.2.x",
+        "pillow-12.3.x",
+        "pyasn1-0.6.x",
         "requests-2.34.x"
       ],
-      "words": "vue-i18n@11.3.3-osera-00002: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "vue-i18n@11.3.3-osera-00002: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, ip-2.0.x, is_js-0.9.x, jsonwebtoken-8.5.x, lodash.pick-4.4.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, parsejson-0.0.x, phantomjs-1.9.x, picomatch-2.2.x, picomatch-2.3.x, picomatch-3.0.x, picomatch-4.0.x, shell-quote-1.8.x, static-eval-2.0.x, string-3.0.x, useragent-2.2.x, useragent-2.3.x, xlsx-0.18.x, xmldom-0.1.x, aiohttp-3.13.x, aiohttp-3.14.x, certifi-2026.7.x, click-8.1.x, click-8.2.x, click-8.3.x, dnspython-2.7.x, dnspython-2.8.x, dnspython-2.9.x, gitpython-3.1.x, graphql-core-3.2.x, h11-0.14.x, joblib-1.4.x, lxml-5.3.x, lxml-6.0.x, oauthlib-3.3.x, oauthlib-4.0.x, pillow-12.2.x, pillow-12.3.x, pyasn1-0.6.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-10T13:51:43Z"
     }
   ]
