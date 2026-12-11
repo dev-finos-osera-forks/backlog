@@ -22,6 +22,9 @@
         "hoek-4.2.x",
         "http-cache-semantics-3.8.x",
         "http-cache-semantics-4.1.x",
+        "http-cache-semantics-4.2.x",
+        "ip-1.0.x",
+        "ip-1.1.x",
         "jsonwebtoken-8.5.x",
         "lodash-4.17.x",
         "lodash-4.18.x",
@@ -29,7 +32,7 @@
         "shell-quote-1.8.x",
         "requests-2.34.x"
       ],
-      "words": "@angular/animations@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@angular/animations@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-12-10T16:51:20Z"
     },
     {
@@ -54,6 +57,9 @@
         "hoek-4.2.x",
         "http-cache-semantics-3.8.x",
         "http-cache-semantics-4.1.x",
+        "http-cache-semantics-4.2.x",
+        "ip-1.0.x",
+        "ip-1.1.x",
         "jsonwebtoken-8.5.x",
         "lodash-4.17.x",
         "lodash-4.18.x",
@@ -61,7 +67,7 @@
         "shell-quote-1.8.x",
         "requests-2.34.x"
       ],
-      "words": "@angular/common@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@angular/common@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-12-10T16:36:20Z"
     },
     {
@@ -86,6 +92,9 @@
         "hoek-4.2.x",
         "http-cache-semantics-3.8.x",
         "http-cache-semantics-4.1.x",
+        "http-cache-semantics-4.2.x",
+        "ip-1.0.x",
+        "ip-1.1.x",
         "jsonwebtoken-8.5.x",
         "lodash-4.17.x",
         "lodash-4.18.x",
@@ -93,7 +102,7 @@
         "shell-quote-1.8.x",
         "requests-2.34.x"
       ],
-      "words": "@angular/compiler-cli@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@angular/compiler-cli@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-12-10T16:46:20Z"
     },
     {
@@ -118,6 +127,9 @@
         "hoek-4.2.x",
         "http-cache-semantics-3.8.x",
         "http-cache-semantics-4.1.x",
+        "http-cache-semantics-4.2.x",
+        "ip-1.0.x",
+        "ip-1.1.x",
         "jsonwebtoken-8.5.x",
         "lodash-4.17.x",
         "lodash-4.18.x",
@@ -125,7 +137,7 @@
         "shell-quote-1.8.x",
         "requests-2.34.x"
       ],
-      "words": "@angular/compiler@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@angular/compiler@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-12-10T16:42:01Z"
     },
     {
@@ -150,6 +162,9 @@
         "hoek-4.2.x",
         "http-cache-semantics-3.8.x",
         "http-cache-semantics-4.1.x",
+        "http-cache-semantics-4.2.x",
+        "ip-1.0.x",
+        "ip-1.1.x",
         "jsonwebtoken-8.5.x",
         "lodash-4.17.x",
         "lodash-4.18.x",
@@ -157,7 +172,7 @@
         "shell-quote-1.8.x",
         "requests-2.34.x"
       ],
-      "words": "@angular/core@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@angular/core@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-12-10T17:46:20Z"
     },
     {
@@ -182,6 +197,9 @@
         "hoek-4.2.x",
         "http-cache-semantics-3.8.x",
         "http-cache-semantics-4.1.x",
+        "http-cache-semantics-4.2.x",
+        "ip-1.0.x",
+        "ip-1.1.x",
         "jsonwebtoken-8.5.x",
         "lodash-4.17.x",
         "lodash-4.18.x",
@@ -189,7 +207,7 @@
         "shell-quote-1.8.x",
         "requests-2.34.x"
       ],
-      "words": "@angular/elements@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@angular/elements@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-12-10T16:56:20Z"
     },
     {
@@ -214,6 +232,9 @@
         "hoek-4.2.x",
         "http-cache-semantics-3.8.x",
         "http-cache-semantics-4.1.x",
+        "http-cache-semantics-4.2.x",
+        "ip-1.0.x",
+        "ip-1.1.x",
         "jsonwebtoken-8.5.x",
         "lodash-4.17.x",
         "lodash-4.18.x",
@@ -221,7 +242,7 @@
         "shell-quote-1.8.x",
         "requests-2.34.x"
       ],
-      "words": "@angular/forms@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@angular/forms@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-12-10T17:17:20Z"
     },
     {
@@ -246,6 +267,9 @@
         "hoek-4.2.x",
         "http-cache-semantics-3.8.x",
         "http-cache-semantics-4.1.x",
+        "http-cache-semantics-4.2.x",
+        "ip-1.0.x",
+        "ip-1.1.x",
         "jsonwebtoken-8.5.x",
         "lodash-4.17.x",
         "lodash-4.18.x",
@@ -253,7 +277,7 @@
         "shell-quote-1.8.x",
         "requests-2.34.x"
       ],
-      "words": "@angular/language-service@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@angular/language-service@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-12-10T17:31:23Z"
     },
     {
@@ -278,6 +302,9 @@
         "hoek-4.2.x",
         "http-cache-semantics-3.8.x",
         "http-cache-semantics-4.1.x",
+        "http-cache-semantics-4.2.x",
+        "ip-1.0.x",
+        "ip-1.1.x",
         "jsonwebtoken-8.5.x",
         "lodash-4.17.x",
         "lodash-4.18.x",
@@ -285,7 +312,7 @@
         "shell-quote-1.8.x",
         "requests-2.34.x"
       ],
-      "words": "@angular/localize@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@angular/localize@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-12-10T17:36:20Z"
     },
     {
@@ -310,6 +337,9 @@
         "hoek-4.2.x",
         "http-cache-semantics-3.8.x",
         "http-cache-semantics-4.1.x",
+        "http-cache-semantics-4.2.x",
+        "ip-1.0.x",
+        "ip-1.1.x",
         "jsonwebtoken-8.5.x",
         "lodash-4.17.x",
         "lodash-4.18.x",
@@ -317,7 +347,7 @@
         "shell-quote-1.8.x",
         "requests-2.34.x"
       ],
-      "words": "@angular/platform-browser-dynamic@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@angular/platform-browser-dynamic@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-12-10T17:17:20Z"
     },
     {
@@ -342,6 +372,9 @@
         "hoek-4.2.x",
         "http-cache-semantics-3.8.x",
         "http-cache-semantics-4.1.x",
+        "http-cache-semantics-4.2.x",
+        "ip-1.0.x",
+        "ip-1.1.x",
         "jsonwebtoken-8.5.x",
         "lodash-4.17.x",
         "lodash-4.18.x",
@@ -349,7 +382,7 @@
         "shell-quote-1.8.x",
         "requests-2.34.x"
       ],
-      "words": "@angular/platform-browser@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@angular/platform-browser@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-12-10T17:01:20Z"
     },
     {
@@ -374,6 +407,9 @@
         "hoek-4.2.x",
         "http-cache-semantics-3.8.x",
         "http-cache-semantics-4.1.x",
+        "http-cache-semantics-4.2.x",
+        "ip-1.0.x",
+        "ip-1.1.x",
         "jsonwebtoken-8.5.x",
         "lodash-4.17.x",
         "lodash-4.18.x",
@@ -381,7 +417,7 @@
         "shell-quote-1.8.x",
         "requests-2.34.x"
       ],
-      "words": "@angular/platform-server@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@angular/platform-server@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-12-10T17:17:20Z"
     },
     {
@@ -406,6 +442,9 @@
         "hoek-4.2.x",
         "http-cache-semantics-3.8.x",
         "http-cache-semantics-4.1.x",
+        "http-cache-semantics-4.2.x",
+        "ip-1.0.x",
+        "ip-1.1.x",
         "jsonwebtoken-8.5.x",
         "lodash-4.17.x",
         "lodash-4.18.x",
@@ -413,7 +452,7 @@
         "shell-quote-1.8.x",
         "requests-2.34.x"
       ],
-      "words": "@angular/router@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@angular/router@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-12-10T17:26:20Z"
     },
     {
@@ -438,6 +477,9 @@
         "hoek-4.2.x",
         "http-cache-semantics-3.8.x",
         "http-cache-semantics-4.1.x",
+        "http-cache-semantics-4.2.x",
+        "ip-1.0.x",
+        "ip-1.1.x",
         "jsonwebtoken-8.5.x",
         "lodash-4.17.x",
         "lodash-4.18.x",
@@ -445,7 +487,7 @@
         "shell-quote-1.8.x",
         "requests-2.34.x"
       ],
-      "words": "@angular/service-worker@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@angular/service-worker@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-12-10T17:41:20Z"
     },
     {
@@ -470,6 +512,9 @@
         "hoek-4.2.x",
         "http-cache-semantics-3.8.x",
         "http-cache-semantics-4.1.x",
+        "http-cache-semantics-4.2.x",
+        "ip-1.0.x",
+        "ip-1.1.x",
         "jsonwebtoken-8.5.x",
         "lodash-4.17.x",
         "lodash-4.18.x",
@@ -477,7 +522,7 @@
         "shell-quote-1.8.x",
         "requests-2.34.x"
       ],
-      "words": "@angular/upgrade@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@angular/upgrade@19.2.26-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-12-10T17:21:20Z"
     },
     {
@@ -502,6 +547,9 @@
         "hoek-4.2.x",
         "http-cache-semantics-3.8.x",
         "http-cache-semantics-4.1.x",
+        "http-cache-semantics-4.2.x",
+        "ip-1.0.x",
+        "ip-1.1.x",
         "jsonwebtoken-8.5.x",
         "lodash-4.17.x",
         "lodash-4.18.x",
@@ -509,7 +557,7 @@
         "shell-quote-1.8.x",
         "requests-2.34.x"
       ],
-      "words": "@intlify/core-base@11.3.3-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@intlify/core-base@11.3.3-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-24T10:15:14Z"
     },
     {
@@ -534,6 +582,9 @@
         "hoek-4.2.x",
         "http-cache-semantics-3.8.x",
         "http-cache-semantics-4.1.x",
+        "http-cache-semantics-4.2.x",
+        "ip-1.0.x",
+        "ip-1.1.x",
         "jsonwebtoken-8.5.x",
         "lodash-4.17.x",
         "lodash-4.18.x",
@@ -541,7 +592,7 @@
         "shell-quote-1.8.x",
         "requests-2.34.x"
       ],
-      "words": "@intlify/core-base@11.3.3-osera-00002: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@intlify/core-base@11.3.3-osera-00002: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-24T10:15:14Z"
     },
     {
@@ -566,6 +617,9 @@
         "hoek-4.2.x",
         "http-cache-semantics-3.8.x",
         "http-cache-semantics-4.1.x",
+        "http-cache-semantics-4.2.x",
+        "ip-1.0.x",
+        "ip-1.1.x",
         "jsonwebtoken-8.5.x",
         "lodash-4.17.x",
         "lodash-4.18.x",
@@ -573,7 +627,7 @@
         "shell-quote-1.8.x",
         "requests-2.34.x"
       ],
-      "words": "@intlify/core@11.3.3-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@intlify/core@11.3.3-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-24T10:15:14Z"
     },
     {
@@ -598,6 +652,9 @@
         "hoek-4.2.x",
         "http-cache-semantics-3.8.x",
         "http-cache-semantics-4.1.x",
+        "http-cache-semantics-4.2.x",
+        "ip-1.0.x",
+        "ip-1.1.x",
         "jsonwebtoken-8.5.x",
         "lodash-4.17.x",
         "lodash-4.18.x",
@@ -605,7 +662,7 @@
         "shell-quote-1.8.x",
         "requests-2.34.x"
       ],
-      "words": "@intlify/core@11.3.3-osera-00002: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@intlify/core@11.3.3-osera-00002: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-24T10:15:14Z"
     },
     {
@@ -630,6 +687,9 @@
         "hoek-4.2.x",
         "http-cache-semantics-3.8.x",
         "http-cache-semantics-4.1.x",
+        "http-cache-semantics-4.2.x",
+        "ip-1.0.x",
+        "ip-1.1.x",
         "jsonwebtoken-8.5.x",
         "lodash-4.17.x",
         "lodash-4.18.x",
@@ -637,7 +697,7 @@
         "shell-quote-1.8.x",
         "requests-2.34.x"
       ],
-      "words": "@intlify/devtools-types@11.3.3-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@intlify/devtools-types@11.3.3-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-24T10:15:14Z"
     },
     {
@@ -662,6 +722,9 @@
         "hoek-4.2.x",
         "http-cache-semantics-3.8.x",
         "http-cache-semantics-4.1.x",
+        "http-cache-semantics-4.2.x",
+        "ip-1.0.x",
+        "ip-1.1.x",
         "jsonwebtoken-8.5.x",
         "lodash-4.17.x",
         "lodash-4.18.x",
@@ -669,7 +732,7 @@
         "shell-quote-1.8.x",
         "requests-2.34.x"
       ],
-      "words": "@intlify/devtools-types@11.3.3-osera-00002: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@intlify/devtools-types@11.3.3-osera-00002: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-24T10:15:14Z"
     },
     {
@@ -694,6 +757,9 @@
         "hoek-4.2.x",
         "http-cache-semantics-3.8.x",
         "http-cache-semantics-4.1.x",
+        "http-cache-semantics-4.2.x",
+        "ip-1.0.x",
+        "ip-1.1.x",
         "jsonwebtoken-8.5.x",
         "lodash-4.17.x",
         "lodash-4.18.x",
@@ -701,7 +767,7 @@
         "shell-quote-1.8.x",
         "requests-2.34.x"
       ],
-      "words": "@intlify/message-compiler@11.3.3-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@intlify/message-compiler@11.3.3-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-24T10:15:14Z"
     },
     {
@@ -726,6 +792,9 @@
         "hoek-4.2.x",
         "http-cache-semantics-3.8.x",
         "http-cache-semantics-4.1.x",
+        "http-cache-semantics-4.2.x",
+        "ip-1.0.x",
+        "ip-1.1.x",
         "jsonwebtoken-8.5.x",
         "lodash-4.17.x",
         "lodash-4.18.x",
@@ -733,7 +802,7 @@
         "shell-quote-1.8.x",
         "requests-2.34.x"
       ],
-      "words": "@intlify/message-compiler@11.3.3-osera-00002: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@intlify/message-compiler@11.3.3-osera-00002: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-24T10:15:14Z"
     },
     {
@@ -758,6 +827,9 @@
         "hoek-4.2.x",
         "http-cache-semantics-3.8.x",
         "http-cache-semantics-4.1.x",
+        "http-cache-semantics-4.2.x",
+        "ip-1.0.x",
+        "ip-1.1.x",
         "jsonwebtoken-8.5.x",
         "lodash-4.17.x",
         "lodash-4.18.x",
@@ -765,7 +837,7 @@
         "shell-quote-1.8.x",
         "requests-2.34.x"
       ],
-      "words": "@intlify/shared@11.3.3-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@intlify/shared@11.3.3-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-24T10:15:14Z"
     },
     {
@@ -790,6 +862,9 @@
         "hoek-4.2.x",
         "http-cache-semantics-3.8.x",
         "http-cache-semantics-4.1.x",
+        "http-cache-semantics-4.2.x",
+        "ip-1.0.x",
+        "ip-1.1.x",
         "jsonwebtoken-8.5.x",
         "lodash-4.17.x",
         "lodash-4.18.x",
@@ -797,7 +872,7 @@
         "shell-quote-1.8.x",
         "requests-2.34.x"
       ],
-      "words": "@intlify/shared@11.3.3-osera-00002: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@intlify/shared@11.3.3-osera-00002: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-24T10:15:14Z"
     },
     {
@@ -822,6 +897,9 @@
         "hoek-4.2.x",
         "http-cache-semantics-3.8.x",
         "http-cache-semantics-4.1.x",
+        "http-cache-semantics-4.2.x",
+        "ip-1.0.x",
+        "ip-1.1.x",
         "jsonwebtoken-8.5.x",
         "lodash-4.17.x",
         "lodash-4.18.x",
@@ -829,7 +907,7 @@
         "shell-quote-1.8.x",
         "requests-2.34.x"
       ],
-      "words": "@intlify/vue-i18n-core@11.3.3-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@intlify/vue-i18n-core@11.3.3-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-24T10:15:14Z"
     },
     {
@@ -854,6 +932,9 @@
         "hoek-4.2.x",
         "http-cache-semantics-3.8.x",
         "http-cache-semantics-4.1.x",
+        "http-cache-semantics-4.2.x",
+        "ip-1.0.x",
+        "ip-1.1.x",
         "jsonwebtoken-8.5.x",
         "lodash-4.17.x",
         "lodash-4.18.x",
@@ -861,7 +942,7 @@
         "shell-quote-1.8.x",
         "requests-2.34.x"
       ],
-      "words": "@intlify/vue-i18n-core@11.3.3-osera-00002: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "@intlify/vue-i18n-core@11.3.3-osera-00002: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-24T10:15:14Z"
     },
     {
@@ -886,6 +967,9 @@
         "hoek-4.2.x",
         "http-cache-semantics-3.8.x",
         "http-cache-semantics-4.1.x",
+        "http-cache-semantics-4.2.x",
+        "ip-1.0.x",
+        "ip-1.1.x",
         "jsonwebtoken-8.5.x",
         "lodash-4.17.x",
         "lodash-4.18.x",
@@ -893,7 +977,7 @@
         "shell-quote-1.8.x",
         "requests-2.34.x"
       ],
-      "words": "angular-animate@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "angular-animate@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-10T16:01:11Z"
     },
     {
@@ -918,6 +1002,9 @@
         "hoek-4.2.x",
         "http-cache-semantics-3.8.x",
         "http-cache-semantics-4.1.x",
+        "http-cache-semantics-4.2.x",
+        "ip-1.0.x",
+        "ip-1.1.x",
         "jsonwebtoken-8.5.x",
         "lodash-4.17.x",
         "lodash-4.18.x",
@@ -925,7 +1012,7 @@
         "shell-quote-1.8.x",
         "requests-2.34.x"
       ],
-      "words": "angular-aria@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "angular-aria@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-10T16:06:43Z"
     },
     {
@@ -950,6 +1037,9 @@
         "hoek-4.2.x",
         "http-cache-semantics-3.8.x",
         "http-cache-semantics-4.1.x",
+        "http-cache-semantics-4.2.x",
+        "ip-1.0.x",
+        "ip-1.1.x",
         "jsonwebtoken-8.5.x",
         "lodash-4.17.x",
         "lodash-4.18.x",
@@ -957,7 +1047,7 @@
         "shell-quote-1.8.x",
         "requests-2.34.x"
       ],
-      "words": "angular-cookies@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "angular-cookies@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-10T16:11:43Z"
     },
     {
@@ -982,6 +1072,9 @@
         "hoek-4.2.x",
         "http-cache-semantics-3.8.x",
         "http-cache-semantics-4.1.x",
+        "http-cache-semantics-4.2.x",
+        "ip-1.0.x",
+        "ip-1.1.x",
         "jsonwebtoken-8.5.x",
         "lodash-4.17.x",
         "lodash-4.18.x",
@@ -989,7 +1082,7 @@
         "shell-quote-1.8.x",
         "requests-2.34.x"
       ],
-      "words": "angular-i18n@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "angular-i18n@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-10T16:19:44Z"
     },
     {
@@ -1014,6 +1107,9 @@
         "hoek-4.2.x",
         "http-cache-semantics-3.8.x",
         "http-cache-semantics-4.1.x",
+        "http-cache-semantics-4.2.x",
+        "ip-1.0.x",
+        "ip-1.1.x",
         "jsonwebtoken-8.5.x",
         "lodash-4.17.x",
         "lodash-4.18.x",
@@ -1021,7 +1117,7 @@
         "shell-quote-1.8.x",
         "requests-2.34.x"
       ],
-      "words": "angular-loader@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "angular-loader@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-10T16:21:38Z"
     },
     {
@@ -1046,6 +1142,9 @@
         "hoek-4.2.x",
         "http-cache-semantics-3.8.x",
         "http-cache-semantics-4.1.x",
+        "http-cache-semantics-4.2.x",
+        "ip-1.0.x",
+        "ip-1.1.x",
         "jsonwebtoken-8.5.x",
         "lodash-4.17.x",
         "lodash-4.18.x",
@@ -1053,7 +1152,7 @@
         "shell-quote-1.8.x",
         "requests-2.34.x"
       ],
-      "words": "angular-message-format@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "angular-message-format@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-10T16:27:11Z"
     },
     {
@@ -1078,6 +1177,9 @@
         "hoek-4.2.x",
         "http-cache-semantics-3.8.x",
         "http-cache-semantics-4.1.x",
+        "http-cache-semantics-4.2.x",
+        "ip-1.0.x",
+        "ip-1.1.x",
         "jsonwebtoken-8.5.x",
         "lodash-4.17.x",
         "lodash-4.18.x",
@@ -1085,7 +1187,7 @@
         "shell-quote-1.8.x",
         "requests-2.34.x"
       ],
-      "words": "angular-messages@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "angular-messages@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-10T16:31:43Z"
     },
     {
@@ -1110,6 +1212,9 @@
         "hoek-4.2.x",
         "http-cache-semantics-3.8.x",
         "http-cache-semantics-4.1.x",
+        "http-cache-semantics-4.2.x",
+        "ip-1.0.x",
+        "ip-1.1.x",
         "jsonwebtoken-8.5.x",
         "lodash-4.17.x",
         "lodash-4.18.x",
@@ -1117,7 +1222,7 @@
         "shell-quote-1.8.x",
         "requests-2.34.x"
       ],
-      "words": "angular-mocks@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "angular-mocks@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-10T16:36:08Z"
     },
     {
@@ -1142,6 +1247,9 @@
         "hoek-4.2.x",
         "http-cache-semantics-3.8.x",
         "http-cache-semantics-4.1.x",
+        "http-cache-semantics-4.2.x",
+        "ip-1.0.x",
+        "ip-1.1.x",
         "jsonwebtoken-8.5.x",
         "lodash-4.17.x",
         "lodash-4.18.x",
@@ -1149,7 +1257,7 @@
         "shell-quote-1.8.x",
         "requests-2.34.x"
       ],
-      "words": "angular-parse-ext@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "angular-parse-ext@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-10T16:41:41Z"
     },
     {
@@ -1174,6 +1282,9 @@
         "hoek-4.2.x",
         "http-cache-semantics-3.8.x",
         "http-cache-semantics-4.1.x",
+        "http-cache-semantics-4.2.x",
+        "ip-1.0.x",
+        "ip-1.1.x",
         "jsonwebtoken-8.5.x",
         "lodash-4.17.x",
         "lodash-4.18.x",
@@ -1181,7 +1292,7 @@
         "shell-quote-1.8.x",
         "requests-2.34.x"
       ],
-      "words": "angular-resource@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "angular-resource@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-10T16:46:43Z"
     },
     {
@@ -1206,6 +1317,9 @@
         "hoek-4.2.x",
         "http-cache-semantics-3.8.x",
         "http-cache-semantics-4.1.x",
+        "http-cache-semantics-4.2.x",
+        "ip-1.0.x",
+        "ip-1.1.x",
         "jsonwebtoken-8.5.x",
         "lodash-4.17.x",
         "lodash-4.18.x",
@@ -1213,7 +1327,7 @@
         "shell-quote-1.8.x",
         "requests-2.34.x"
       ],
-      "words": "angular-route@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "angular-route@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-10T16:52:12Z"
     },
     {
@@ -1238,6 +1352,9 @@
         "hoek-4.2.x",
         "http-cache-semantics-3.8.x",
         "http-cache-semantics-4.1.x",
+        "http-cache-semantics-4.2.x",
+        "ip-1.0.x",
+        "ip-1.1.x",
         "jsonwebtoken-8.5.x",
         "lodash-4.17.x",
         "lodash-4.18.x",
@@ -1245,7 +1362,7 @@
         "shell-quote-1.8.x",
         "requests-2.34.x"
       ],
-      "words": "angular-sanitize@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "angular-sanitize@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-10T16:56:43Z"
     },
     {
@@ -1270,6 +1387,9 @@
         "hoek-4.2.x",
         "http-cache-semantics-3.8.x",
         "http-cache-semantics-4.1.x",
+        "http-cache-semantics-4.2.x",
+        "ip-1.0.x",
+        "ip-1.1.x",
         "jsonwebtoken-8.5.x",
         "lodash-4.17.x",
         "lodash-4.18.x",
@@ -1277,7 +1397,7 @@
         "shell-quote-1.8.x",
         "requests-2.34.x"
       ],
-      "words": "angular-touch@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "angular-touch@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-10T17:01:44Z"
     },
     {
@@ -1302,6 +1422,9 @@
         "hoek-4.2.x",
         "http-cache-semantics-3.8.x",
         "http-cache-semantics-4.1.x",
+        "http-cache-semantics-4.2.x",
+        "ip-1.0.x",
+        "ip-1.1.x",
         "jsonwebtoken-8.5.x",
         "lodash-4.17.x",
         "lodash-4.18.x",
@@ -1309,7 +1432,7 @@
         "shell-quote-1.8.x",
         "requests-2.34.x"
       ],
-      "words": "angular@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "angular@1.8.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-10T17:07:17Z"
     },
     {
@@ -5926,6 +6049,9 @@
         "hoek-4.2.x",
         "http-cache-semantics-3.8.x",
         "http-cache-semantics-4.1.x",
+        "http-cache-semantics-4.2.x",
+        "ip-1.0.x",
+        "ip-1.1.x",
         "jsonwebtoken-8.5.x",
         "lodash-4.17.x",
         "lodash-4.18.x",
@@ -5933,7 +6059,7 @@
         "shell-quote-1.8.x",
         "requests-2.34.x"
       ],
-      "words": "multer@1.4.5-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "multer@1.4.5-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-12-10T15:56:20Z"
     },
     {
@@ -5958,6 +6084,9 @@
         "hoek-4.2.x",
         "http-cache-semantics-3.8.x",
         "http-cache-semantics-4.1.x",
+        "http-cache-semantics-4.2.x",
+        "ip-1.0.x",
+        "ip-1.1.x",
         "jsonwebtoken-8.5.x",
         "lodash-4.17.x",
         "lodash-4.18.x",
@@ -5965,7 +6094,7 @@
         "shell-quote-1.8.x",
         "requests-2.34.x"
       ],
-      "words": "node-forge@1.3.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "node-forge@1.3.4-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-12-10T16:16:20Z"
     },
     {
@@ -6155,6 +6284,9 @@
         "hoek-4.2.x",
         "http-cache-semantics-3.8.x",
         "http-cache-semantics-4.1.x",
+        "http-cache-semantics-4.2.x",
+        "ip-1.0.x",
+        "ip-1.1.x",
         "jsonwebtoken-8.5.x",
         "lodash-4.17.x",
         "lodash-4.18.x",
@@ -6162,7 +6294,7 @@
         "shell-quote-1.8.x",
         "requests-2.34.x"
       ],
-      "words": "petite-vue-i18n@11.3.3-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "petite-vue-i18n@11.3.3-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-10T12:56:43Z"
     },
     {
@@ -6187,6 +6319,9 @@
         "hoek-4.2.x",
         "http-cache-semantics-3.8.x",
         "http-cache-semantics-4.1.x",
+        "http-cache-semantics-4.2.x",
+        "ip-1.0.x",
+        "ip-1.1.x",
         "jsonwebtoken-8.5.x",
         "lodash-4.17.x",
         "lodash-4.18.x",
@@ -6194,7 +6329,7 @@
         "shell-quote-1.8.x",
         "requests-2.34.x"
       ],
-      "words": "petite-vue-i18n@11.3.3-osera-00002: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "petite-vue-i18n@11.3.3-osera-00002: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-10T13:36:43Z"
     },
     {
@@ -6219,6 +6354,9 @@
         "hoek-4.2.x",
         "http-cache-semantics-3.8.x",
         "http-cache-semantics-4.1.x",
+        "http-cache-semantics-4.2.x",
+        "ip-1.0.x",
+        "ip-1.1.x",
         "jsonwebtoken-8.5.x",
         "lodash-4.17.x",
         "lodash-4.18.x",
@@ -6226,7 +6364,7 @@
         "shell-quote-1.8.x",
         "requests-2.34.x"
       ],
-      "words": "vue-i18n@11.3.3-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "vue-i18n@11.3.3-osera-00001: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-10T13:11:43Z"
     },
     {
@@ -6251,6 +6389,9 @@
         "hoek-4.2.x",
         "http-cache-semantics-3.8.x",
         "http-cache-semantics-4.1.x",
+        "http-cache-semantics-4.2.x",
+        "ip-1.0.x",
+        "ip-1.1.x",
         "jsonwebtoken-8.5.x",
         "lodash-4.17.x",
         "lodash-4.18.x",
@@ -6258,7 +6399,7 @@
         "shell-quote-1.8.x",
         "requests-2.34.x"
       ],
-      "words": "vue-i18n@11.3.3-osera-00002: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
+      "words": "vue-i18n@11.3.3-osera-00002: not listed by any line; other artifacts of  are in the dependency graph of babel-traverse-6.26.x, braces-0.1.x, braces-1.8.x, braces-2.3.x, braces-3.0.x, crypto-js-4.1.x, extract-zip-1.5.x, extract-zip-2.0.x, grunt-karma-0.12.x, grunt-karma-2.0.x, hoek-0.9.x, hoek-2.16.x, hoek-4.2.x, http-cache-semantics-3.8.x, http-cache-semantics-4.1.x, http-cache-semantics-4.2.x, ip-1.0.x, ip-1.1.x, jsonwebtoken-8.5.x, lodash-4.17.x, lodash-4.18.x, pacote-11.2.x, shell-quote-1.8.x, requests-2.34.x, so the graph there may have a hole",
       "first_seen": "2026-11-10T13:51:43Z"
     }
   ]
