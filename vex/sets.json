@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T17:49:16Z",
+  "generated_at": "2026-12-13T07:39:18Z",
   "feed_version": 40,
   "sets": [
     {
@@ -70,6 +70,35 @@
         {
           "member": "@angular/animations@19.2.26-osera-00001",
           "why": "release record not read: the verdict of @angular/animations@19.2.26-osera-00001 speaks for npm/@angular:animations@19.2.26-osera-00001"
+        }
+      ]
+    },
+    {
+      "set": "dev-finos-osera-forks/patch-angular@v19.2.26-osera-00002",
+      "members": 15,
+      "coordinates": [
+        "@angular/animations@19.2.26-osera-00002",
+        "@angular/common@19.2.26-osera-00002",
+        "@angular/compiler-cli@19.2.26-osera-00002",
+        "@angular/compiler@19.2.26-osera-00002",
+        "@angular/core@19.2.26-osera-00002",
+        "@angular/elements@19.2.26-osera-00002",
+        "@angular/forms@19.2.26-osera-00002",
+        "@angular/language-service@19.2.26-osera-00002",
+        "@angular/localize@19.2.26-osera-00002",
+        "@angular/platform-browser-dynamic@19.2.26-osera-00002",
+        "@angular/platform-browser@19.2.26-osera-00002",
+        "@angular/platform-server@19.2.26-osera-00002",
+        "@angular/router@19.2.26-osera-00002",
+        "@angular/service-worker@19.2.26-osera-00002",
+        "@angular/upgrade@19.2.26-osera-00002"
+      ],
+      "state": "held",
+      "held_since": "2026-12-13T07:39:18Z",
+      "reasons": [
+        {
+          "member": "@angular/animations@19.2.26-osera-00002",
+          "why": "release record not read: the verdict of @angular/animations@19.2.26-osera-00002 speaks for npm/@angular:animations@19.2.26-osera-00002"
         }
       ]
     },
