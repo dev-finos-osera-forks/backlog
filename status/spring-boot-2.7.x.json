@@ -1,7 +1,7 @@
 {
   "line": "spring-boot-2.7.x",
   "book_version": "v2026.11.30.33",
-  "as_of": "2026-12-14T18:56:27Z",
+  "as_of": "2026-12-14T18:57:33Z",
   "status": "in progress",
   "chain": "broken: 2 artifacts",
   "in_scope": 196,
@@ -273,6 +273,14 @@
   ],
   "in_progress": [
     {
+      "cve": "CVE-2025-22227",
+      "library": "io.projectreactor.netty:reactor-netty-http"
+    },
+    {
+      "cve": "CVE-2026-2332",
+      "library": "org.eclipse.jetty:jetty-http"
+    },
+    {
       "cve": "CVE-2026-34480",
       "library": "org.apache.logging.log4j:log4j-core"
     },
@@ -287,6 +295,18 @@
     {
       "cve": "CVE-2026-41719",
       "library": "org.springframework.data:spring-data-keyvalue"
+    },
+    {
+      "cve": "CVE-2026-50193",
+      "library": "com.fasterxml.jackson.core:jackson-databind"
+    },
+    {
+      "cve": "CVE-2026-54512",
+      "library": "com.fasterxml.jackson.core:jackson-databind"
+    },
+    {
+      "cve": "CVE-2026-54513",
+      "library": "com.fasterxml.jackson.core:jackson-databind"
     }
   ],
   "open": [
@@ -405,10 +425,6 @@
     {
       "cve": "CVE-2025-11226",
       "library": "ch.qos.logback:logback-core"
-    },
-    {
-      "cve": "CVE-2025-22227",
-      "library": "io.projectreactor.netty:reactor-netty-http"
     },
     {
       "cve": "CVE-2025-22233",
@@ -573,10 +589,6 @@
     {
       "cve": "CVE-2026-22746",
       "library": "org.springframework.security:spring-security-core"
-    },
-    {
-      "cve": "CVE-2026-2332",
-      "library": "org.eclipse.jetty:jetty-http"
     },
     {
       "cve": "CVE-2026-24400",
@@ -795,10 +807,6 @@
       "library": "org.apache.logging.log4j:log4j-api"
     },
     {
-      "cve": "CVE-2026-50193",
-      "library": "com.fasterxml.jackson.core:jackson-databind"
-    },
-    {
       "cve": "CVE-2026-50734",
       "library": "org.apache.activemq:activemq-client"
     },
@@ -813,14 +821,6 @@
     {
       "cve": "CVE-2026-54475",
       "library": "org.apache.activemq:activemq-broker"
-    },
-    {
-      "cve": "CVE-2026-54512",
-      "library": "com.fasterxml.jackson.core:jackson-databind"
-    },
-    {
-      "cve": "CVE-2026-54513",
-      "library": "com.fasterxml.jackson.core:jackson-databind"
     },
     {
       "cve": "CVE-2026-54514",
