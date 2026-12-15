@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-15T15:08:20Z",
+ "as_of": "2026-12-15T20:06:23Z",
  "environment": "dev",
  "ecosystems": [
   "Java",
@@ -7,14 +7,14 @@
  ],
  "totals": {
   "supported_lines": 41,
-  "libraries": 176,
-  "library_versions": 176,
-  "releases": 121,
-  "forks": 34,
-  "artifacts": 651,
-  "cves": 37,
-  "cve_statements": 197,
-  "release_sets": 121,
+  "libraries": 199,
+  "library_versions": 199,
+  "releases": 125,
+  "forks": 36,
+  "artifacts": 697,
+  "cves": 41,
+  "cve_statements": 221,
+  "release_sets": 125,
   "undated_artifacts": 0
  },
  "artifacts_per_day": [
@@ -84,7 +84,7 @@
   },
   {
    "date": "2026-11-10",
-   "count": 14
+   "count": 30
   },
   {
    "date": "2026-11-20",
@@ -96,7 +96,11 @@
   },
   {
    "date": "2026-12-10",
-   "count": 3
+   "count": 18
+  },
+  {
+   "date": "2026-12-13",
+   "count": 15
   }
  ],
  "top_cves": [
@@ -139,6 +143,12 @@
    "libraries": 2,
    "cvss": 7.5,
    "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-118257",
+   "fixed_entries": 12,
+   "libraries": 6,
+   "cvss": null
   },
   {
    "id": "CVE-2026-41844",
@@ -205,6 +215,18 @@
    "cvss_version": "3.1"
   },
   {
+   "id": "CVE-2026-54265",
+   "fixed_entries": 6,
+   "libraries": 3,
+   "cvss": null
+  },
+  {
+   "id": "CVE-2026-118256",
+   "fixed_entries": 5,
+   "libraries": 5,
+   "cvss": null
+  },
+  {
    "id": "CVE-2026-22732",
    "summary": "Spring Security HTTP Headers Are not Written Under Some Conditions",
    "fixed_entries": 5,
@@ -235,33 +257,156 @@
    "libraries": 1,
    "cvss": 9.8,
    "cvss_version": "3.1"
-  },
-  {
-   "id": "CVE-2026-40988",
-   "summary": "Spring Security SAML2 Service Provider: Unbounded writer inflates the compressed SAML payload into memory (DoS)",
-   "fixed_entries": 3,
-   "libraries": 1,
-   "cvss": 7.5,
-   "cvss_version": "3.1"
-  },
-  {
-   "id": "CVE-2026-47884",
-   "summary": "Spring Framework Improper Path Limitation in XsltView",
-   "fixed_entries": 3,
-   "libraries": 1,
-   "cvss": 9.8,
-   "cvss_version": "3.1"
-  },
-  {
-   "id": "CVE-2025-22228",
-   "summary": "Spring Security Does Not Enforce Password Length",
-   "fixed_entries": 2,
-   "libraries": 1,
-   "cvss": 7.4,
-   "cvss_version": "3.1"
   }
  ],
  "libraries": [
+  {
+   "library": "@angular/animations",
+   "ecosystem": "JavaScript",
+   "releases": 2,
+   "latest": "19.2.26-osera-00002",
+   "fixed_entries": 0
+  },
+  {
+   "library": "@angular/common",
+   "ecosystem": "JavaScript",
+   "releases": 2,
+   "latest": "19.2.26-osera-00002",
+   "fixed_entries": 1
+  },
+  {
+   "library": "@angular/compiler",
+   "ecosystem": "JavaScript",
+   "releases": 2,
+   "latest": "19.2.26-osera-00002",
+   "fixed_entries": 2
+  },
+  {
+   "library": "@angular/compiler-cli",
+   "ecosystem": "JavaScript",
+   "releases": 2,
+   "latest": "19.2.26-osera-00002",
+   "fixed_entries": 0
+  },
+  {
+   "library": "@angular/core",
+   "ecosystem": "JavaScript",
+   "releases": 2,
+   "latest": "19.2.26-osera-00002",
+   "fixed_entries": 2
+  },
+  {
+   "library": "@angular/elements",
+   "ecosystem": "JavaScript",
+   "releases": 2,
+   "latest": "19.2.26-osera-00002",
+   "fixed_entries": 0
+  },
+  {
+   "library": "@angular/forms",
+   "ecosystem": "JavaScript",
+   "releases": 2,
+   "latest": "19.2.26-osera-00002",
+   "fixed_entries": 0
+  },
+  {
+   "library": "@angular/language-service",
+   "ecosystem": "JavaScript",
+   "releases": 2,
+   "latest": "19.2.26-osera-00002",
+   "fixed_entries": 2
+  },
+  {
+   "library": "@angular/localize",
+   "ecosystem": "JavaScript",
+   "releases": 2,
+   "latest": "19.2.26-osera-00002",
+   "fixed_entries": 0
+  },
+  {
+   "library": "@angular/platform-browser",
+   "ecosystem": "JavaScript",
+   "releases": 2,
+   "latest": "19.2.26-osera-00002",
+   "fixed_entries": 0
+  },
+  {
+   "library": "@angular/platform-browser-dynamic",
+   "ecosystem": "JavaScript",
+   "releases": 2,
+   "latest": "19.2.26-osera-00002",
+   "fixed_entries": 0
+  },
+  {
+   "library": "@angular/platform-server",
+   "ecosystem": "JavaScript",
+   "releases": 2,
+   "latest": "19.2.26-osera-00002",
+   "fixed_entries": 0
+  },
+  {
+   "library": "@angular/router",
+   "ecosystem": "JavaScript",
+   "releases": 2,
+   "latest": "19.2.26-osera-00002",
+   "fixed_entries": 0
+  },
+  {
+   "library": "@angular/service-worker",
+   "ecosystem": "JavaScript",
+   "releases": 2,
+   "latest": "19.2.26-osera-00002",
+   "fixed_entries": 0
+  },
+  {
+   "library": "@angular/upgrade",
+   "ecosystem": "JavaScript",
+   "releases": 2,
+   "latest": "19.2.26-osera-00002",
+   "fixed_entries": 0
+  },
+  {
+   "library": "@intlify/core",
+   "ecosystem": "JavaScript",
+   "releases": 2,
+   "latest": "11.3.3-osera-00002",
+   "fixed_entries": 3
+  },
+  {
+   "library": "@intlify/core-base",
+   "ecosystem": "JavaScript",
+   "releases": 2,
+   "latest": "11.3.3-osera-00002",
+   "fixed_entries": 3
+  },
+  {
+   "library": "@intlify/devtools-types",
+   "ecosystem": "JavaScript",
+   "releases": 2,
+   "latest": "11.3.3-osera-00002",
+   "fixed_entries": 0
+  },
+  {
+   "library": "@intlify/message-compiler",
+   "ecosystem": "JavaScript",
+   "releases": 2,
+   "latest": "11.3.3-osera-00002",
+   "fixed_entries": 0
+  },
+  {
+   "library": "@intlify/shared",
+   "ecosystem": "JavaScript",
+   "releases": 2,
+   "latest": "11.3.3-osera-00002",
+   "fixed_entries": 2
+  },
+  {
+   "library": "@intlify/vue-i18n-core",
+   "ecosystem": "JavaScript",
+   "releases": 2,
+   "latest": "11.3.3-osera-00002",
+   "fixed_entries": 3
+  },
   {
    "library": "angular",
    "ecosystem": "JavaScript",
@@ -1488,11 +1633,25 @@
    "fixed_entries": 1
   },
   {
+   "library": "petite-vue-i18n",
+   "ecosystem": "JavaScript",
+   "releases": 2,
+   "latest": "11.3.3-osera-00002",
+   "fixed_entries": 3
+  },
+  {
    "library": "tar",
    "ecosystem": "JavaScript",
    "releases": 1,
    "latest": "6.2.2-osera-00001",
    "fixed_entries": 1
+  },
+  {
+   "library": "vue-i18n",
+   "ecosystem": "JavaScript",
+   "releases": 2,
+   "latest": "11.3.3-osera-00002",
+   "fixed_entries": 3
   }
  ],
  "new_cves": [
