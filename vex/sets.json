@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T15:08:20Z",
-  "feed_version": 40,
+  "generated_at": "2026-12-15T20:06:23Z",
+  "feed_version": 41,
   "sets": [
     {
       "set": "dev-finos-osera-forks/patch-angular.js@v1.8.4-osera-00001",
@@ -44,14 +44,8 @@
         "@angular/service-worker@19.2.26-osera-00001",
         "@angular/upgrade@19.2.26-osera-00001"
       ],
-      "state": "held",
-      "held_since": "2026-12-10T16:59:16Z",
-      "reasons": [
-        {
-          "member": "@angular/animations@19.2.26-osera-00001",
-          "why": "release record not read: the verdict of @angular/animations@19.2.26-osera-00001 speaks for npm/@angular:animations@19.2.26-osera-00001"
-        }
-      ]
+      "state": "in the feed",
+      "statements": 3
     },
     {
       "set": "dev-finos-osera-forks/patch-angular@v19.2.26-osera-00002",
@@ -73,14 +67,8 @@
         "@angular/service-worker@19.2.26-osera-00002",
         "@angular/upgrade@19.2.26-osera-00002"
       ],
-      "state": "held",
-      "held_since": "2026-12-13T07:39:18Z",
-      "reasons": [
-        {
-          "member": "@angular/animations@19.2.26-osera-00002",
-          "why": "release record not read: the verdict of @angular/animations@19.2.26-osera-00002 speaks for npm/@angular:animations@19.2.26-osera-00002"
-        }
-      ]
+      "state": "in the feed",
+      "statements": 4
     },
     {
       "set": "dev-finos-osera-forks/patch-crypto-js@v4.1.2-osera-00001",
@@ -2176,14 +2164,8 @@
         "petite-vue-i18n@11.3.3-osera-00001",
         "vue-i18n@11.3.3-osera-00001"
       ],
-      "state": "held",
-      "held_since": "2026-11-27T12:16:18Z",
-      "reasons": [
-        {
-          "member": "@intlify/core-base@11.3.3-osera-00001",
-          "why": "release record not read: the verdict of @intlify/core-base@11.3.3-osera-00001 speaks for npm/@intlify:core-base@11.3.3-osera-00001"
-        }
-      ]
+      "state": "in the feed",
+      "statements": 6
     },
     {
       "set": "dev-finos-osera-forks/patch-vue-i18n@v11.3.3-osera-00002",
@@ -2198,14 +2180,8 @@
         "petite-vue-i18n@11.3.3-osera-00002",
         "vue-i18n@11.3.3-osera-00002"
       ],
-      "state": "held",
-      "held_since": "2026-11-27T12:16:18Z",
-      "reasons": [
-        {
-          "member": "@intlify/core-base@11.3.3-osera-00002",
-          "why": "release record not read: the verdict of @intlify/core-base@11.3.3-osera-00002 speaks for npm/@intlify:core-base@11.3.3-osera-00002"
-        }
-      ]
+      "state": "in the feed",
+      "statements": 11
     }
   ]
 }
