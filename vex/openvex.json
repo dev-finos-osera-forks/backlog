@@ -4,9 +4,9 @@
   "author": "OSERA Exchange",
   "role": "the exchange republishing the producers' statements for whole promoted release sets",
   "timestamp": "2026-10-08T10:22:10Z",
-  "last_updated": "2026-12-10T16:19:18Z",
-  "version": 40,
-  "tooling": "osera-feed 2d8149fa2375194afbc8f6f6b696c7417a3ff783",
+  "last_updated": "2026-12-15T20:06:23Z",
+  "version": 41,
+  "tooling": "osera-feed a6a05297f3ada5ca9d46d74e6b55a2526ddddaef",
   "statements": [
     {
       "vulnerability": {
@@ -3018,6 +3018,294 @@
     },
     {
       "vulnerability": {
+        "name": "CVE-2026-54266",
+        "aliases": [
+          "GHSA-39pv-4j6c-2g6v"
+        ]
+      },
+      "timestamp": "2026-12-13T07:31:08Z",
+      "products": [
+        {
+          "@id": "pkg:npm/%40angular/common@19.2.26-osera-00002"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-54265",
+        "aliases": [
+          "GHSA-58w9-8g37-x9v5"
+        ]
+      },
+      "timestamp": "2026-12-10T16:41:06Z",
+      "products": [
+        {
+          "@id": "pkg:npm/%40angular/compiler@19.2.26-osera-00001"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-54265",
+        "aliases": [
+          "GHSA-58w9-8g37-x9v5"
+        ]
+      },
+      "timestamp": "2026-12-13T07:31:13Z",
+      "products": [
+        {
+          "@id": "pkg:npm/%40angular/compiler@19.2.26-osera-00002"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-54265",
+        "aliases": [
+          "GHSA-58w9-8g37-x9v5"
+        ]
+      },
+      "timestamp": "2026-12-10T17:46:13Z",
+      "products": [
+        {
+          "@id": "pkg:npm/%40angular/core@19.2.26-osera-00001"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-54265",
+        "aliases": [
+          "GHSA-58w9-8g37-x9v5"
+        ]
+      },
+      "timestamp": "2026-12-13T07:36:04Z",
+      "products": [
+        {
+          "@id": "pkg:npm/%40angular/core@19.2.26-osera-00002"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-54265",
+        "aliases": [
+          "GHSA-58w9-8g37-x9v5"
+        ]
+      },
+      "timestamp": "2026-12-10T17:31:07Z",
+      "products": [
+        {
+          "@id": "pkg:npm/%40angular/language-service@19.2.26-osera-00001"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-54265",
+        "aliases": [
+          "GHSA-58w9-8g37-x9v5"
+        ]
+      },
+      "timestamp": "2026-12-13T07:32:03Z",
+      "products": [
+        {
+          "@id": "pkg:npm/%40angular/language-service@19.2.26-osera-00002"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-118257",
+        "aliases": [
+          "GHSA-83rm-6c8r-g728"
+        ]
+      },
+      "timestamp": "2026-11-10T12:51:05Z",
+      "products": [
+        {
+          "@id": "pkg:npm/%40intlify/core-base@11.3.3-osera-00001"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-118256",
+        "aliases": [
+          "GHSA-8rc2-428q-7ww3"
+        ]
+      },
+      "timestamp": "2026-11-10T13:31:01Z",
+      "products": [
+        {
+          "@id": "pkg:npm/%40intlify/core-base@11.3.3-osera-00002"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-118257",
+        "aliases": [
+          "GHSA-83rm-6c8r-g728"
+        ]
+      },
+      "timestamp": "2026-11-10T13:31:01Z",
+      "products": [
+        {
+          "@id": "pkg:npm/%40intlify/core-base@11.3.3-osera-00002"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-118257",
+        "aliases": [
+          "GHSA-83rm-6c8r-g728"
+        ]
+      },
+      "timestamp": "2026-11-10T13:01:03Z",
+      "products": [
+        {
+          "@id": "pkg:npm/%40intlify/core@11.3.3-osera-00001"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-118256",
+        "aliases": [
+          "GHSA-8rc2-428q-7ww3"
+        ]
+      },
+      "timestamp": "2026-11-10T13:40:58Z",
+      "products": [
+        {
+          "@id": "pkg:npm/%40intlify/core@11.3.3-osera-00002"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-118257",
+        "aliases": [
+          "GHSA-83rm-6c8r-g728"
+        ]
+      },
+      "timestamp": "2026-11-10T13:40:58Z",
+      "products": [
+        {
+          "@id": "pkg:npm/%40intlify/core@11.3.3-osera-00002"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-118257",
+        "aliases": [
+          "GHSA-83rm-6c8r-g728"
+        ]
+      },
+      "timestamp": "2026-11-10T12:35:57Z",
+      "products": [
+        {
+          "@id": "pkg:npm/%40intlify/shared@11.3.3-osera-00001"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-118257",
+        "aliases": [
+          "GHSA-83rm-6c8r-g728"
+        ]
+      },
+      "timestamp": "2026-11-10T13:16:01Z",
+      "products": [
+        {
+          "@id": "pkg:npm/%40intlify/shared@11.3.3-osera-00002"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-118257",
+        "aliases": [
+          "GHSA-83rm-6c8r-g728"
+        ]
+      },
+      "timestamp": "2026-11-10T13:05:58Z",
+      "products": [
+        {
+          "@id": "pkg:npm/%40intlify/vue-i18n-core@11.3.3-osera-00001"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-118256",
+        "aliases": [
+          "GHSA-8rc2-428q-7ww3"
+        ]
+      },
+      "timestamp": "2026-11-10T13:46:01Z",
+      "products": [
+        {
+          "@id": "pkg:npm/%40intlify/vue-i18n-core@11.3.3-osera-00002"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-118257",
+        "aliases": [
+          "GHSA-83rm-6c8r-g728"
+        ]
+      },
+      "timestamp": "2026-11-10T13:46:01Z",
+      "products": [
+        {
+          "@id": "pkg:npm/%40intlify/vue-i18n-core@11.3.3-osera-00002"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
         "name": "CVE-2026-11998",
         "aliases": [
           "GHSA-7x27-g8rg-x87w"
@@ -3098,6 +3386,54 @@
     },
     {
       "vulnerability": {
+        "name": "CVE-2026-118257",
+        "aliases": [
+          "GHSA-83rm-6c8r-g728"
+        ]
+      },
+      "timestamp": "2026-11-10T12:55:59Z",
+      "products": [
+        {
+          "@id": "pkg:npm/petite-vue-i18n@11.3.3-osera-00001"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-118256",
+        "aliases": [
+          "GHSA-8rc2-428q-7ww3"
+        ]
+      },
+      "timestamp": "2026-11-10T13:35:56Z",
+      "products": [
+        {
+          "@id": "pkg:npm/petite-vue-i18n@11.3.3-osera-00002"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-118257",
+        "aliases": [
+          "GHSA-83rm-6c8r-g728"
+        ]
+      },
+      "timestamp": "2026-11-10T13:35:56Z",
+      "products": [
+        {
+          "@id": "pkg:npm/petite-vue-i18n@11.3.3-osera-00002"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
         "name": "CVE-2026-23745",
         "aliases": [
           "GHSA-8qq5-rm4j-mr97"
@@ -3107,6 +3443,54 @@
       "products": [
         {
           "@id": "pkg:npm/tar@6.2.2-osera-00001"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-118257",
+        "aliases": [
+          "GHSA-83rm-6c8r-g728"
+        ]
+      },
+      "timestamp": "2026-11-10T13:10:57Z",
+      "products": [
+        {
+          "@id": "pkg:npm/vue-i18n@11.3.3-osera-00001"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-118256",
+        "aliases": [
+          "GHSA-8rc2-428q-7ww3"
+        ]
+      },
+      "timestamp": "2026-11-10T13:51:01Z",
+      "products": [
+        {
+          "@id": "pkg:npm/vue-i18n@11.3.3-osera-00002"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "moderne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-118257",
+        "aliases": [
+          "GHSA-83rm-6c8r-g728"
+        ]
+      },
+      "timestamp": "2026-11-10T13:51:01Z",
+      "products": [
+        {
+          "@id": "pkg:npm/vue-i18n@11.3.3-osera-00002"
         }
       ],
       "status": "fixed",
