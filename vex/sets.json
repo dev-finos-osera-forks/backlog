@@ -1,27 +1,7 @@
 {
-  "generated_at": "2026-12-13T07:39:18Z",
+  "generated_at": "2026-12-15T15:08:20Z",
   "feed_version": 40,
   "sets": [
-    {
-      "set": "dev-finos-osera-forks/@",
-      "members": 2,
-      "coordinates": [
-        "org.springframework:spring-expression@5.3.39.1-osera-00007",
-        "org.springframework:spring-instrument@5.3.39.1-osera-00007"
-      ],
-      "state": "held",
-      "held_since": "2026-12-04T13:46:19Z",
-      "reasons": [
-        {
-          "member": "org.springframework:spring-expression@5.3.39.1-osera-00007",
-          "why": "evidence chain not complete: files: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); evidence: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); signatures: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); document: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); producer: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); verdict: failed (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); fork: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); tag: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); upload: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); tagger: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39)"
-        },
-        {
-          "member": "org.springframework:spring-instrument@5.3.39.1-osera-00007",
-          "why": "evidence chain not complete: files: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); evidence: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); signatures: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); document: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); producer: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); verdict: failed (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); fork: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); tag: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); upload: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); tagger: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39)"
-        }
-      ]
-    },
     {
       "set": "dev-finos-osera-forks/patch-angular.js@v1.8.4-osera-00001",
       "members": 14,
@@ -1692,15 +1672,15 @@
         "org.springframework:spring-websocket@5.3.39.1-osera-00007"
       ],
       "state": "held",
-      "held_since": "2026-12-04T13:46:19Z",
+      "held_since": "2026-12-15T15:08:20Z",
       "reasons": [
         {
           "member": "org.springframework:spring-expression@5.3.39.1-osera-00007",
-          "why": "evidence chain not complete: files: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); evidence: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); signatures: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); document: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); producer: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); verdict: failed (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); fork: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); tag: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); upload: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); tagger: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39)"
+          "why": "not promoted"
         },
         {
           "member": "org.springframework:spring-instrument@5.3.39.1-osera-00007",
-          "why": "evidence chain not complete: files: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); evidence: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); signatures: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); document: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); producer: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); verdict: failed (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); fork: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); tag: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); upload: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39); tagger: not checked (Gate rejected the release: REL-003-JAVA.CHECK-001 fail: sequence 00007 is not greater than already-released 5.3.39.1-osera-00012 on line 5.3.39)"
+          "why": "not promoted"
         }
       ]
     },
