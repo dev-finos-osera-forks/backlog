@@ -1656,6 +1656,16 @@
  ],
  "new_cves": [
   {
+   "id": "CVE-2026-90436",
+   "summary": "Apache Axis 1.x: Unauthenticated SOAP faults can trigger remote code execution",
+   "library": "org.apache.axis:axis",
+   "version": "1.4",
+   "first_seen": "2026-12-17T11:30:08Z",
+   "status": "open",
+   "cvss": 9.8,
+   "cvss_version": "3.1"
+  },
+  {
    "id": "CVE-2026-59281",
    "summary": "Spring Framework Cross-site Scripting via EscapedErrors",
    "library": "org.springframework:spring-web",
@@ -1666,6 +1676,6 @@
    "cvss_version": "3.1"
   }
  ],
- "new_cves_as_of": "2026-12-04T10:30:05Z",
+ "new_cves_as_of": "2026-12-17T11:30:08Z",
  "new_cves_since": "2026-11-19T07:29:16Z"
 }
