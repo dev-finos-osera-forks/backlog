@@ -2675,20 +2675,6 @@
       }
     },
     {
-      "purl": "pkg:maven/io.projectreactor.addons/reactor-adapter@3.4.11.1-osera-00001",
-      "producer": "cp-osera-dev",
-      "fork": "patch-reactor-addons",
-      "tag": "v3.4.11.1-osera-00001",
-      "links": {
-        "fork": {
-          "state": "present"
-        },
-        "tag": {
-          "state": "present"
-        }
-      }
-    },
-    {
       "purl": "pkg:maven/io.projectreactor.addons/reactor-extra@3.4.11.1-osera-00001",
       "producer": "cp-osera-dev",
       "fork": "patch-reactor-addons",
@@ -4751,20 +4737,6 @@
       "producer": "cp-osera-dev",
       "fork": "patch-spring-data-build",
       "tag": "v1.5.18.1-osera-00005",
-      "links": {
-        "fork": {
-          "state": "present"
-        },
-        "tag": {
-          "state": "present"
-        }
-      }
-    },
-    {
-      "purl": "pkg:maven/org.springframework.data/spring-data-r2dbc@1.5.18.1-osera-00006",
-      "producer": "cp-osera-dev",
-      "fork": "patch-spring-data-build",
-      "tag": "v1.5.18.1-osera-00006",
       "links": {
         "fork": {
           "state": "present"
