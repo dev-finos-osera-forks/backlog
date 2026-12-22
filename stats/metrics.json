@@ -1656,6 +1656,26 @@
  ],
  "new_cves": [
   {
+   "id": "CVE-2026-71290",
+   "summary": "Apache HttpComponents Client async HttpClient does not enforce BUILTIN hostname verification",
+   "library": "org.apache.httpcomponents.client5:httpclient5",
+   "version": "5.4.4",
+   "first_seen": "2026-12-22T12:00:08Z",
+   "status": "open",
+   "cvss": 9.1,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-71290",
+   "summary": "Apache HttpComponents Client async HttpClient does not enforce BUILTIN hostname verification",
+   "library": "org.apache.httpcomponents.client5:httpclient5",
+   "version": "5.5.2",
+   "first_seen": "2026-12-22T12:00:08Z",
+   "status": "open",
+   "cvss": 9.1,
+   "cvss_version": "3.1"
+  },
+  {
    "id": "CVE-2026-90436",
    "summary": "Apache Axis 1.x: Unauthenticated SOAP faults can trigger remote code execution",
    "library": "org.apache.axis:axis",
@@ -1676,6 +1696,6 @@
    "cvss_version": "3.1"
   }
  ],
- "new_cves_as_of": "2026-12-17T11:30:08Z",
+ "new_cves_as_of": "2026-12-22T12:00:08Z",
  "new_cves_since": "2026-11-19T07:29:16Z"
 }
