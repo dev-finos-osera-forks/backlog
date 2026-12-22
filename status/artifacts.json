@@ -1,48 +1,6 @@
 {
   "artifacts": [
     {
-      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.13.5.1-osera-00001",
-      "producer": "cp-osera-dev",
-      "fork": "patch-jackson-annotations",
-      "tag": "v2.13.5.1-osera-00001",
-      "links": {
-        "fork": {
-          "state": "present"
-        },
-        "tag": {
-          "state": "present"
-        }
-      }
-    },
-    {
-      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.13.5.1-osera-00002",
-      "producer": "cp-osera-dev",
-      "fork": "patch-jackson-annotations",
-      "tag": "v2.13.5.1-osera-00002",
-      "links": {
-        "fork": {
-          "state": "present"
-        },
-        "tag": {
-          "state": "present"
-        }
-      }
-    },
-    {
-      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.13.5.1-osera-00003",
-      "producer": "cp-osera-dev",
-      "fork": "patch-jackson-annotations",
-      "tag": "v2.13.5.1-osera-00003",
-      "links": {
-        "fork": {
-          "state": "present"
-        },
-        "tag": {
-          "state": "present"
-        }
-      }
-    },
-    {
       "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.13.5.1-osera-00004",
       "producer": "cp-osera-dev",
       "fork": "patch-jackson-annotations",
@@ -89,34 +47,6 @@
       "producer": "cp-osera-dev",
       "fork": "patch-jackson-annotations",
       "tag": "v2.13.5.1-osera-00007",
-      "links": {
-        "fork": {
-          "state": "present"
-        },
-        "tag": {
-          "state": "present"
-        }
-      }
-    },
-    {
-      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.13.5.1-osera-00001",
-      "producer": "cp-osera-dev",
-      "fork": "patch-jackson-core",
-      "tag": "v2.13.5.1-osera-00001",
-      "links": {
-        "fork": {
-          "state": "present"
-        },
-        "tag": {
-          "state": "present"
-        }
-      }
-    },
-    {
-      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.13.5.1-osera-00002",
-      "producer": "cp-osera-dev",
-      "fork": "patch-jackson-core",
-      "tag": "v2.13.5.1-osera-00002",
       "links": {
         "fork": {
           "state": "present"
@@ -2661,20 +2591,6 @@
       }
     },
     {
-      "purl": "pkg:maven/com.fasterxml.jackson/jackson-bom@2.13.5.1-osera-00001",
-      "producer": "cp-osera-dev",
-      "fork": "patch-jackson-bom",
-      "tag": "v2.13.5.1-osera-00001",
-      "links": {
-        "fork": {
-          "state": "present"
-        },
-        "tag": {
-          "state": "present"
-        }
-      }
-    },
-    {
       "purl": "pkg:maven/io.projectreactor.addons/reactor-adapter@3.4.11.1-osera-00001",
       "producer": "cp-osera-dev",
       "fork": "patch-reactor-addons",
@@ -4691,118 +4607,6 @@
       }
     },
     {
-      "purl": "pkg:maven/org.springframework.data/spring-data-r2dbc@1.5.18.1-osera-00001",
-      "producer": "cp-osera-dev",
-      "fork": "patch-spring-data-build",
-      "tag": "v1.5.18.1-osera-00001",
-      "links": {
-        "fork": {
-          "state": "present"
-        },
-        "tag": {
-          "state": "present"
-        }
-      }
-    },
-    {
-      "purl": "pkg:maven/org.springframework.data/spring-data-r2dbc@1.5.18.1-osera-00002",
-      "producer": "cp-osera-dev",
-      "fork": "patch-spring-data-build",
-      "tag": "v1.5.18.1-osera-00002",
-      "links": {
-        "fork": {
-          "state": "present"
-        },
-        "tag": {
-          "state": "present"
-        }
-      }
-    },
-    {
-      "purl": "pkg:maven/org.springframework.data/spring-data-r2dbc@1.5.18.1-osera-00003",
-      "producer": "cp-osera-dev",
-      "fork": "patch-spring-data-build",
-      "tag": "v1.5.18.1-osera-00003",
-      "links": {
-        "fork": {
-          "state": "present"
-        },
-        "tag": {
-          "state": "present"
-        }
-      }
-    },
-    {
-      "purl": "pkg:maven/org.springframework.data/spring-data-r2dbc@1.5.18.1-osera-00004",
-      "producer": "cp-osera-dev",
-      "fork": "patch-spring-data-build",
-      "tag": "v1.5.18.1-osera-00004",
-      "links": {
-        "fork": {
-          "state": "present"
-        },
-        "tag": {
-          "state": "present"
-        }
-      }
-    },
-    {
-      "purl": "pkg:maven/org.springframework.data/spring-data-r2dbc@1.5.18.1-osera-00005",
-      "producer": "cp-osera-dev",
-      "fork": "patch-spring-data-build",
-      "tag": "v1.5.18.1-osera-00005",
-      "links": {
-        "fork": {
-          "state": "present"
-        },
-        "tag": {
-          "state": "present"
-        }
-      }
-    },
-    {
-      "purl": "pkg:maven/org.springframework.data/spring-data-r2dbc@1.5.18.1-osera-00006",
-      "producer": "cp-osera-dev",
-      "fork": "patch-spring-data-build",
-      "tag": "v1.5.18.1-osera-00006",
-      "links": {
-        "fork": {
-          "state": "present"
-        },
-        "tag": {
-          "state": "present"
-        }
-      }
-    },
-    {
-      "purl": "pkg:maven/org.springframework.data/spring-data-r2dbc@1.5.18.1-osera-00007",
-      "producer": "cp-osera-dev",
-      "fork": "patch-spring-data-build",
-      "tag": "v1.5.18.1-osera-00007",
-      "links": {
-        "fork": {
-          "state": "present"
-        },
-        "tag": {
-          "state": "present"
-        }
-      }
-    },
-    {
-      "purl": "pkg:maven/org.springframework.data/spring-data-r2dbc@1.5.18.1-osera-00008",
-      "producer": "cp-osera-dev",
-      "fork": "patch-spring-data-build",
-      "tag": "v1.5.18.1-osera-00008",
-      "links": {
-        "fork": {
-          "state": "present"
-        },
-        "tag": {
-          "state": "present"
-        }
-      }
-    },
-    {
       "purl": "pkg:maven/org.springframework.data/spring-data-redis@2.7.18.1-osera-00001",
       "producer": "cp-osera-dev",
       "fork": "patch-spring-data-redis",
@@ -4975,34 +4779,6 @@
       "producer": "cp-osera-dev",
       "fork": "patch-spring-graphql",
       "tag": "v1.0.6.1-osera-00001",
-      "links": {
-        "fork": {
-          "state": "present"
-        },
-        "tag": {
-          "state": "present"
-        }
-      }
-    },
-    {
-      "purl": "pkg:maven/org.springframework.hateoas/spring-hateoas@1.5.6.1-osera-00001",
-      "producer": "cp-osera-dev",
-      "fork": "patch-spring-hateoas",
-      "tag": "v1.5.6.1-osera-00001",
-      "links": {
-        "fork": {
-          "state": "present"
-        },
-        "tag": {
-          "state": "present"
-        }
-      }
-    },
-    {
-      "purl": "pkg:maven/org.springframework.hateoas/spring-hateoas@1.5.6.1-osera-00002",
-      "producer": "cp-osera-dev",
-      "fork": "patch-spring-hateoas",
-      "tag": "v1.5.6.1-osera-00002",
       "links": {
         "fork": {
           "state": "present"
