@@ -1220,6 +1220,12 @@
    "first_seen": "2026-11-19T07:29:16Z"
   },
   {
+   "cve": "CVE-2026-12860",
+   "library": "org.bouncycastle:bcprov-jdk18on",
+   "version": "1.78.1",
+   "first_seen": "2026-12-23T12:00:09Z"
+  },
+  {
    "cve": "CVE-2026-133325",
    "library": "org.apache.tomcat.embed:tomcat-embed-core",
    "version": "9.0.124",
@@ -2100,6 +2106,18 @@
    "library": "org.springframework:spring-webmvc",
    "version": "5.3.39",
    "first_seen": "2026-11-19T07:29:16Z"
+  },
+  {
+   "cve": "CVE-2026-59414",
+   "library": "org.springframework.boot:spring-boot-actuator-autoconfigure",
+   "version": "2.7.18",
+   "first_seen": "2026-12-23T12:00:09Z"
+  },
+  {
+   "cve": "CVE-2026-59414",
+   "library": "org.springframework.boot:spring-boot-autoconfigure",
+   "version": "2.7.18",
+   "first_seen": "2026-12-23T12:00:09Z"
   },
   {
    "cve": "CVE-2026-59871",

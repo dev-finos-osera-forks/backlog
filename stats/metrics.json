@@ -1656,6 +1656,36 @@
  ],
  "new_cves": [
   {
+   "id": "CVE-2026-12860",
+   "summary": "Bouncy Castle Java RSA PKCS#1 verification skips final hash bytes for NULL-omitted DigestInfo",
+   "library": "org.bouncycastle:bcprov-jdk18on",
+   "version": "1.78.1",
+   "first_seen": "2026-12-23T12:00:09Z",
+   "status": "open",
+   "cvss": 5.3,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-59414",
+   "summary": "Spring Boot request matchers may allow authorization bypass through trailing-slash path normalization",
+   "library": "org.springframework.boot:spring-boot-actuator-autoconfigure",
+   "version": "2.7.18",
+   "first_seen": "2026-12-23T12:00:09Z",
+   "status": "open",
+   "cvss": 9.1,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-59414",
+   "summary": "Spring Boot request matchers may allow authorization bypass through trailing-slash path normalization",
+   "library": "org.springframework.boot:spring-boot-autoconfigure",
+   "version": "2.7.18",
+   "first_seen": "2026-12-23T12:00:09Z",
+   "status": "open",
+   "cvss": 9.1,
+   "cvss_version": "3.1"
+  },
+  {
    "id": "CVE-2026-71290",
    "summary": "Apache HttpComponents Client async HttpClient does not enforce BUILTIN hostname verification",
    "library": "org.apache.httpcomponents.client5:httpclient5",
@@ -1696,6 +1726,6 @@
    "cvss_version": "3.1"
   }
  ],
- "new_cves_as_of": "2026-12-22T12:00:08Z",
+ "new_cves_as_of": "2026-12-23T12:00:09Z",
  "new_cves_since": "2026-11-19T07:29:16Z"
 }
