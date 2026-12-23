@@ -617,34 +617,6 @@
       }
     },
     {
-      "purl": "pkg:maven/com.fasterxml.jackson.dataformat/jackson-dataformat-xml@2.13.5.1-osera-00001",
-      "producer": "cp-osera-dev",
-      "fork": "patch-jackson-dataformat-xml",
-      "tag": "v2.13.5.1-osera-00001",
-      "links": {
-        "fork": {
-          "state": "present"
-        },
-        "tag": {
-          "state": "present"
-        }
-      }
-    },
-    {
-      "purl": "pkg:maven/com.fasterxml.jackson.dataformat/jackson-dataformat-xml@2.13.5.1-osera-00002",
-      "producer": "cp-osera-dev",
-      "fork": "patch-jackson-dataformat-xml",
-      "tag": "v2.13.5.1-osera-00002",
-      "links": {
-        "fork": {
-          "state": "present"
-        },
-        "tag": {
-          "state": "present"
-        }
-      }
-    },
-    {
       "purl": "pkg:maven/com.fasterxml.jackson.dataformat/jackson-dataformat-xml@2.13.5.1-osera-00003",
       "producer": "cp-osera-dev",
       "fork": "patch-jackson-dataformat-xml",
