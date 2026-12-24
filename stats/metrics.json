@@ -1656,6 +1656,56 @@
  ],
  "new_cves": [
   {
+   "id": "CVE-2026-47857",
+   "summary": "Reactor Core Flux.windowTimeout fair-backpressure index wraparound can permanently hang streams",
+   "library": "io.projectreactor:reactor-core",
+   "version": "3.4.41",
+   "first_seen": "2026-12-24T12:00:08Z",
+   "status": "open",
+   "cvss": 5.9,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-59273",
+   "summary": "Spring Security ELRequestMatcher permits code execution through unrestricted SpEL evaluation",
+   "library": "org.springframework.security:spring-security-web",
+   "version": "5.7.14",
+   "first_seen": "2026-12-24T12:00:08Z",
+   "status": "open",
+   "cvss": 6.6,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-59276",
+   "summary": "Spring Security uses non-constant-time comparisons for security-sensitive values",
+   "library": "org.springframework.security:spring-security-core",
+   "version": "5.7.14",
+   "first_seen": "2026-12-24T12:00:08Z",
+   "status": "open",
+   "cvss": 5.9,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-59276",
+   "summary": "Spring Security uses non-constant-time comparisons for security-sensitive values",
+   "library": "org.springframework.security:spring-security-web",
+   "version": "5.7.14",
+   "first_seen": "2026-12-24T12:00:08Z",
+   "status": "open",
+   "cvss": 5.9,
+   "cvss_version": "3.1"
+  },
+  {
+   "id": "CVE-2026-59282",
+   "summary": "Spring Framework denial of service via unbounded list growth in data binding",
+   "library": "org.springframework:spring-beans",
+   "version": "5.3.39",
+   "first_seen": "2026-12-24T12:00:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
    "id": "CVE-2026-12860",
    "summary": "Bouncy Castle Java RSA PKCS#1 verification skips final hash bytes for NULL-omitted DigestInfo",
    "library": "org.bouncycastle:bcprov-jdk18on",
@@ -1726,6 +1776,6 @@
    "cvss_version": "3.1"
   }
  ],
- "new_cves_as_of": "2026-12-23T12:00:09Z",
+ "new_cves_as_of": "2026-12-24T12:00:08Z",
  "new_cves_since": "2026-11-19T07:29:16Z"
 }
