@@ -1,10 +1,10 @@
 {
   "line": "spring-boot-2.7.x",
   "book_version": "v2026.11.30.33",
-  "as_of": "2026-12-23T11:36:50Z",
+  "as_of": "2026-12-24T11:39:46Z",
   "status": "in progress",
   "chain": "broken: 1 artifact",
-  "in_scope": 384,
+  "in_scope": 393,
   "fixed": [
     {
       "cve": "CVE-2016-1000027",
@@ -851,6 +851,14 @@
       "library": "org.apache.tomcat.embed:tomcat-embed-core"
     },
     {
+      "cve": "CVE-2026-15554",
+      "library": "io.undertow:undertow-core"
+    },
+    {
+      "cve": "CVE-2026-15561",
+      "library": "io.undertow:undertow-core"
+    },
+    {
       "cve": "CVE-2026-19032",
       "library": "com.fasterxml.jackson.core:jackson-databind"
     },
@@ -1287,6 +1295,14 @@
       "library": "org.springframework.security:spring-security-web"
     },
     {
+      "cve": "CVE-2026-47857",
+      "library": "io.projectreactor:reactor-core"
+    },
+    {
+      "cve": "CVE-2026-47857",
+      "library": "io.projectreactor:reactor-core"
+    },
+    {
       "cve": "CVE-2026-47893",
       "library": "org.springframework:spring-webflux"
     },
@@ -1411,12 +1427,32 @@
       "library": "io.netty:netty-codec-http"
     },
     {
+      "cve": "CVE-2026-5680",
+      "library": "io.undertow:undertow-core"
+    },
+    {
       "cve": "CVE-2026-56819",
       "library": "io.netty:netty-codec-http2"
     },
     {
+      "cve": "CVE-2026-59273",
+      "library": "org.springframework.security:spring-security-web"
+    },
+    {
+      "cve": "CVE-2026-59276",
+      "library": "org.springframework.security:spring-security-core"
+    },
+    {
+      "cve": "CVE-2026-59276",
+      "library": "org.springframework.security:spring-security-web"
+    },
+    {
       "cve": "CVE-2026-59281",
       "library": "org.springframework:spring-web"
+    },
+    {
+      "cve": "CVE-2026-59282",
+      "library": "org.springframework:spring-beans"
     },
     {
       "cve": "CVE-2026-59286",
