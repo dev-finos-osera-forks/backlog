@@ -1656,6 +1656,16 @@
  ],
  "new_cves": [
   {
+   "id": "CVE-2026-9563",
+   "summary": "Eclipse Parsson vulnerable to Uncontrolled Resource Consumption when parsing untrusted JSON",
+   "library": "org.eclipse.parsson:parsson",
+   "version": "1.0.5",
+   "first_seen": "2026-12-29T12:30:08Z",
+   "status": "open",
+   "cvss": 7.5,
+   "cvss_version": "3.1"
+  },
+  {
    "id": "CVE-2026-47857",
    "summary": "Reactor Core Flux.windowTimeout fair-backpressure index wraparound can permanently hang streams",
    "library": "io.projectreactor:reactor-core",
@@ -1776,6 +1786,6 @@
    "cvss_version": "3.1"
   }
  ],
- "new_cves_as_of": "2026-12-24T12:00:08Z",
+ "new_cves_as_of": "2026-12-29T12:30:08Z",
  "new_cves_since": "2026-11-19T07:29:16Z"
 }
