@@ -4,8 +4,8 @@
   "author": "OSERA Exchange",
   "role": "the exchange republishing the producers' statements for whole promoted release sets",
   "timestamp": "2026-10-08T10:22:10Z",
-  "last_updated": "2026-12-29T22:03:49Z",
-  "version": 42,
+  "last_updated": "2026-12-29T22:08:33Z",
+  "version": 43,
   "tooling": "osera-feed 92922adb9d9a120931b5e4ae8007a996a28a72ef",
   "statements": [
     {
@@ -153,6 +153,19 @@
       "vulnerability": {
         "name": "CVE-2025-22228"
       },
+      "timestamp": "2026-10-01T12:17:09Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.springframework.security/spring-security-crypto@5.7.14.1-osera-00004"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "cp-osera-dev"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-22228"
+      },
       "timestamp": "2026-10-01T12:23:41Z",
       "products": [
         {
@@ -173,6 +186,22 @@
       "products": [
         {
           "@id": "pkg:maven/org.springframework.security/spring-security-saml2-service-provider@5.7.14.1-osera-00003"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "cp-osera-dev"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-40988",
+        "aliases": [
+          "GHSA-m69x-pw9p-7j3q"
+        ]
+      },
+      "timestamp": "2026-10-01T12:17:32Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.springframework.security/spring-security-saml2-service-provider@5.7.14.1-osera-00004"
         }
       ],
       "status": "fixed",
@@ -269,6 +298,38 @@
       "products": [
         {
           "@id": "pkg:maven/org.springframework.security/spring-security-web@5.7.14.1-osera-00003"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "cp-osera-dev"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-22732",
+        "aliases": [
+          "GHSA-mf92-479x-3373"
+        ]
+      },
+      "timestamp": "2026-10-01T12:17:36Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.springframework.security/spring-security-web@5.7.14.1-osera-00004"
+        }
+      ],
+      "status": "fixed",
+      "supplier": "cp-osera-dev"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-47838",
+        "aliases": [
+          "GHSA-293q-567p-wmwq"
+        ]
+      },
+      "timestamp": "2026-10-01T12:17:36Z",
+      "products": [
+        {
+          "@id": "pkg:maven/org.springframework.security/spring-security-web@5.7.14.1-osera-00004"
         }
       ],
       "status": "fixed",
