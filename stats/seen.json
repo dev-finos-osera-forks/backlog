@@ -2216,6 +2216,12 @@
    "first_seen": "2026-11-19T07:29:16Z"
   },
   {
+   "cve": "CVE-2026-61487",
+   "library": "org.apache.activemq:activemq-broker",
+   "version": "5.16.8",
+   "first_seen": "2026-12-31T13:00:08Z"
+  },
+  {
    "cve": "CVE-2026-61634",
    "library": "com.rabbitmq:amqp-client",
    "version": "5.14.3",
