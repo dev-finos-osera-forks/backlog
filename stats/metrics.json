@@ -1656,6 +1656,16 @@
  ],
  "new_cves": [
   {
+   "id": "CVE-2026-61487",
+   "summary": "Apache ActiveMQ Broker, Apache ActiveMQ All, Apache ActiveMQ have an Improper Authorization vulnerability",
+   "library": "org.apache.activemq:activemq-broker",
+   "version": "5.16.8",
+   "first_seen": "2026-12-31T13:00:08Z",
+   "status": "open",
+   "cvss": 6.5,
+   "cvss_version": "3.1"
+  },
+  {
    "id": "CVE-2026-9563",
    "summary": "Eclipse Parsson vulnerable to Uncontrolled Resource Consumption when parsing untrusted JSON",
    "library": "org.eclipse.parsson:parsson",
@@ -1786,6 +1796,6 @@
    "cvss_version": "3.1"
   }
  ],
- "new_cves_as_of": "2026-12-29T12:30:08Z",
+ "new_cves_as_of": "2026-12-31T13:00:08Z",
  "new_cves_since": "2026-11-19T07:29:16Z"
 }
